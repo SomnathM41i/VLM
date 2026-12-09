@@ -1,0 +1,205 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+.welcome-screen {
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse at 8% 10%, rgba(255, 77, 148, 0.12), transparent 28%),
+    radial-gradient(ellipse at 94% 82%, rgba(168, 8, 76, 0.1), transparent 30%),
+    var(--color-app-canvas);
+}
+
+.welcome-flower {
+  position: absolute;
+  color: var(--color-magenta-soft);
+  opacity: 0.18;
+  font-size: 9rem;
+  line-height: 1;
+  pointer-events: none;
+}
+.welcome-flower-top {
+  top: 2%;
+  left: -3.5rem;
+  transform: rotate(-28deg);
+}
+.welcome-hands {
+  width: min(90vw, 25rem);
+  height: clamp(9rem, 30vh, 15rem);
+  margin-top: 1.2rem;
+  border-radius: 1.25rem;
+  background:
+    linear-gradient(0deg, rgba(255, 250, 252, 0.06), rgba(255, 250, 252, 0.06)),
+    url('../assets/images/welcome-hands.webp') center 44% / cover;
+  box-shadow: 0 12px 32px rgba(92, 4, 41, 0.14);
+}
+
+/* Registration is a long, task-focused flow. These scoped styles preserve the
+ * app's calm visual language while keeping controls and save actions easy to
+ * use one-handed on smaller screens. */
+.registration-screen {
+  padding-inline: max(1rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+}
+
+.registration-section-card {
+  border-color: var(--color-line-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.registration-submit-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  padding-top: 1rem;
+  padding-bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  background: linear-gradient(to bottom, transparent, var(--color-cream) 35%);
+}
+
+@media (min-width: 640px) {
+  .registration-screen {
+    padding-inline: 1.5rem;
+  }
+
+  .registration-section-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 640px) {
+  .welcome-screen {
+    max-width: 32rem;
+    margin-inline: auto;
+    border-radius: 1.5rem;
+    box-shadow: 0 16px 60px rgba(92, 4, 41, 0.12);
+  }
+}
+
+/* Safe-area helpers. Mobile browsers report these insets so the app can avoid
+ * the notch, the home indicator and the rounded corners. */
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@utility pl-safe {
+  padding-left: env(safe-area-inset-left, 0px);
+}
+
+@utility pr-safe {
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+@utility bottom-safe {
+  bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'tnum' 0;
+  }
+
+  /* Native-app feel: chrome does not get selected, dragged or long-press
+   * callouts the way web pages do. Form fields and long-form text still can. */
+  nav,
+  header,
+  button,
+  a,
+  [role='button'],
+  img {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  img {
+    -webkit-user-drag: none;
+  }
+
+  input,
+  textarea,
+  select,
+  [contenteditable] {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+
+  /* Taps respond instantly (no 300ms double-tap-zoom delay). */
+  a,
+  button,
+  [role='button'] {
+    touch-action: manipulation;
+  }
+
+  /* Devanagari copy should always use the Marathi-capable face. */
+  :lang(mr) {
+    font-family: var(--font-deva);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  h1.page-title,
+  h2.editorial-title {
+    font-family: var(--font-display);
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-berry);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-rose);
+    color: var(--color-berry-dark);
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(232, 24, 111, 0.25);
+    border-radius: 999px;
+  }
+}
+
+/* Users who ask their device to reduce motion get a still interface. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
