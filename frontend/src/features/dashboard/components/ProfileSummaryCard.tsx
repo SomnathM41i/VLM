@@ -25,12 +25,12 @@ export function ProfileSummaryCard({ summary }: ProfileSummaryCardProps) {
   return (
     <section
       aria-label="Profile summary"
-      className="relative overflow-hidden rounded-card bg-gradient-to-br from-berry-deep via-berry to-magenta p-5 text-white shadow-lift"
+      className="relative overflow-hidden rounded-card border border-gold/40 bg-gradient-to-br from-maroon-deep via-maroon-dark to-maroon p-5 text-white shadow-lift"
     >
       {/* Decorative brand flourish. */}
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute -top-10 -right-8 size-36 rounded-full bg-magenta-soft/30 blur-2xl"
+        className="pointer-events-none absolute -top-10 -right-8 size-36 rounded-full bg-gold/20 blur-2xl"
       />
 
       <div className="relative flex items-start gap-4">
@@ -38,7 +38,7 @@ export function ProfileSummaryCard({ summary }: ProfileSummaryCardProps) {
           src={photoUrl ?? summary.photoUrl}
           name={summary.name}
           size="lg"
-          className="ring-white/25"
+          className="ring-gold/60"
         />
 
         <div className="min-w-0 flex-1">
@@ -70,7 +70,7 @@ export function ProfileSummaryCard({ summary }: ProfileSummaryCardProps) {
         </div>
       </div>
 
-      <div className="relative mt-4 flex items-center justify-between gap-3 border-t border-white/10 pt-4">
+      <div className="relative mt-4 flex items-center justify-between gap-3 border-t border-gold/25 pt-4">
         <p className="text-2xs leading-relaxed text-white/70">
           {isComplete
             ? 'Your profile is complete.'
@@ -79,7 +79,7 @@ export function ProfileSummaryCard({ summary }: ProfileSummaryCardProps) {
 
         <Link
           to={routes.profileEdit}
-          className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-2xs font-bold text-berry shadow-soft transition hover:bg-rose active:scale-95"
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-2xs font-bold text-maroon shadow-soft transition hover:bg-blush active:scale-95"
         >
           <PencilLine className="size-3.5" aria-hidden="true" />
           Edit

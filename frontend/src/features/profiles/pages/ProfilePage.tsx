@@ -264,7 +264,7 @@ export function ProfilePage() {
         )}
       </main>
 
-      <footer className="shrink-0 border-t border-line bg-white px-4 py-3">
+      <footer className="shrink-0 border-t border-gold/30 bg-white px-4 py-3">
         <Button
           variant="outline"
           fullWidth

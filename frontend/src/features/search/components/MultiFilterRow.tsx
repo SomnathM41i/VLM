@@ -71,7 +71,7 @@ export function MultiFilterRow({
     <>
       <div className="grid min-h-[3.35rem] grid-cols-[minmax(0,1fr)_minmax(0,0.92fr)] items-center gap-3">
         <span className="flex min-w-0 items-center gap-3 text-[13px] text-ink">
-          <Icon className="size-[18px] shrink-0 text-[#5f5b5c]" strokeWidth={1.7} />
+          <Icon className="size-[18px] shrink-0 text-gold-dark" strokeWidth={1.7} />
           <span className="truncate">{label}</span>
         </span>
         <button
@@ -80,7 +80,7 @@ export function MultiFilterRow({
           aria-haspopup="dialog"
           aria-label={`${label}: ${summary}`}
           onClick={() => setOpen(true)}
-          className="relative h-10 w-full rounded-xl border border-[#eee9e7] bg-white pr-8 pl-3 text-left text-[13px] text-ink outline-none focus:border-berry/50 disabled:opacity-55"
+          className="relative h-10 w-full rounded-xl border border-line-strong bg-white pr-8 pl-3 text-left text-[13px] text-ink outline-none focus:border-maroon focus:ring-2 focus:ring-gold/25 disabled:opacity-55"
         >
           <span className="block truncate">{summary}</span>
           <ChevronDown className="pointer-events-none absolute top-1/2 right-2.5 size-4 -translate-y-1/2 text-ink" />
@@ -102,7 +102,7 @@ export function MultiFilterRow({
                 type="button"
                 aria-label="Close"
                 onClick={close}
-                className="flex size-9 shrink-0 items-center justify-center rounded-full text-ink hover:bg-rose"
+                className="flex size-9 shrink-0 items-center justify-center rounded-full text-ink hover:bg-blush"
               >
                 <X className="size-5" aria-hidden="true" />
               </button>
@@ -110,7 +110,7 @@ export function MultiFilterRow({
 
             {options.length > 8 ? (
               <div className="shrink-0 px-4 pb-2">
-                <div className="flex h-10 items-center gap-2 rounded-xl border border-[#eee9e7] px-3">
+                <div className="flex h-10 items-center gap-2 rounded-xl border border-line-strong px-3">
                   <Search className="size-4 shrink-0 text-muted" aria-hidden="true" />
                   <input
                     type="search"
@@ -129,7 +129,7 @@ export function MultiFilterRow({
                 const checked = values.includes(option.value)
                 return (
                   <li key={option.value}>
-                    <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg px-2 py-2 text-sm text-ink hover:bg-cream">
+                    <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg px-2 py-2 text-sm text-ink hover:bg-ivory">
                       <input
                         type="checkbox"
                         checked={checked}
@@ -138,7 +138,7 @@ export function MultiFilterRow({
                       />
                       <span
                         aria-hidden="true"
-                        className={`flex size-5 shrink-0 items-center justify-center rounded border peer-focus-visible:ring-2 peer-focus-visible:ring-berry/30 ${checked ? 'border-berry bg-berry text-white' : 'border-line-strong bg-white'}`}
+                        className={`flex size-5 shrink-0 items-center justify-center rounded border peer-focus-visible:ring-2 peer-focus-visible:ring-maroon/30 ${checked ? 'border-maroon bg-maroon text-white' : 'border-line-strong bg-white'}`}
                       >
                         {checked ? <Check className="size-3.5" /> : null}
                       </span>
@@ -157,14 +157,14 @@ export function MultiFilterRow({
                 type="button"
                 disabled={!values.length}
                 onClick={() => onChange([])}
-                className="h-11 rounded-xl border border-line-strong text-sm font-semibold text-berry disabled:opacity-55"
+                className="h-11 rounded-xl border border-line-strong text-sm font-semibold text-maroon disabled:opacity-55"
               >
                 Clear
               </button>
               <button
                 type="button"
                 onClick={close}
-                className="h-11 rounded-xl bg-berry text-sm font-semibold text-white"
+                className="h-11 rounded-xl bg-maroon text-sm font-semibold text-white"
               >
                 {values.length ? `Done (${values.length})` : 'Done'}
               </button>

@@ -82,7 +82,7 @@ export function ProfilePhotosPage() {
     >
       <div className="space-y-4">
         <Card className="space-y-3">
-          <div className="flex items-center gap-2 text-berry">
+          <div className="flex items-center gap-2 text-maroon">
             <Camera className="size-4" aria-hidden="true" />
             <h2 className="text-sm font-semibold">Profile photo</h2>
           </div>
@@ -95,7 +95,7 @@ export function ProfilePhotosPage() {
             aria-label="Choose profile photo"
             accept="image/*"
             onChange={(event) => setProfileFile(event.target.files?.[0] ?? null)}
-            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-rose file:px-3 file:py-2 file:text-xs file:font-semibold file:text-berry"
+            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-blush file:px-3 file:py-2 file:text-xs file:font-semibold file:text-maroon"
           />
           {profileFile ? <p className="text-xs text-muted">Selected: {profileFile.name}</p> : null}
           <Button
@@ -109,7 +109,7 @@ export function ProfilePhotosPage() {
         </Card>
 
         <Card className="space-y-3">
-          <div className="flex items-center gap-2 text-berry">
+          <div className="flex items-center gap-2 text-maroon">
             <Images className="size-4" aria-hidden="true" />
             <h2 className="text-sm font-semibold">Add gallery photo</h2>
           </div>
@@ -119,7 +119,7 @@ export function ProfilePhotosPage() {
             aria-label="Choose gallery photo"
             accept="image/*"
             onChange={(event) => setGalleryFile(event.target.files?.[0] ?? null)}
-            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-rose file:px-3 file:py-2 file:text-xs file:font-semibold file:text-berry"
+            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-blush file:px-3 file:py-2 file:text-xs file:font-semibold file:text-maroon"
           />
           {galleryFile ? <p className="text-xs text-muted">Selected: {galleryFile.name}</p> : null}
           <Button

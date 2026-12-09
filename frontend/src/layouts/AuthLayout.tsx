@@ -11,7 +11,7 @@ export function AuthLayout() {
   const location = useLocation()
 
   return (
-    <div className="flex min-h-dvh flex-col bg-cream">
+    <div className="flex min-h-dvh flex-col bg-ivory">
       <main className="mx-auto flex w-full max-w-lg flex-1 flex-col">
         <div key={location.pathname} className="flex flex-1 animate-fade-in flex-col">
           <Outlet />

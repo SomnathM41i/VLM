@@ -1248,7 +1248,7 @@ export function SectionStepPage({
   return (
     <form className="flex flex-1 flex-col pb-2" onSubmit={handleSubmit} noValidate>
       <Card className="registration-section-card grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <h2 className="text-base font-semibold text-berry sm:col-span-2">
+        <h2 className="text-base font-semibold text-maroon sm:col-span-2">
           {sectionConfig.title}
         </h2>
         {profileEdit && readStatus === 'reading' ? (
@@ -1305,7 +1305,7 @@ export function SectionStepPage({
                     type="checkbox"
                     checked={sameWorkAddress}
                     onChange={(event) => toggleSameWorkAddress(event.target.checked)}
-                    className="mt-0.5 size-4 shrink-0 accent-berry focus-visible:outline-berry"
+                    className="mt-0.5 size-4 shrink-0 accent-maroon focus-visible:outline-maroon"
                   />
                   <span>Work address same as home address</span>
                 </label>
@@ -1321,7 +1321,7 @@ export function SectionStepPage({
                     type="checkbox"
                     checked={isIitGraduate}
                     onChange={(event) => toggleIitGraduate(event.target.checked)}
-                    className="mt-0.5 size-4 shrink-0 accent-berry focus-visible:outline-berry"
+                    className="mt-0.5 size-4 shrink-0 accent-maroon focus-visible:outline-maroon"
                   />
                   <span>IIT graduate</span>
                 </label>
@@ -1332,7 +1332,7 @@ export function SectionStepPage({
         })}
         {section === 'horoscope' && (
           <div className="flex min-w-0 flex-col gap-1.5 sm:col-span-2">
-            <span className="text-xs font-semibold text-berry">Birth time</span>
+            <span className="text-xs font-semibold text-maroon">Birth time</span>
             <div className="grid min-w-0 grid-cols-2 gap-2 sm:grid-cols-4">
               <SelectField
                 label="Hour"
@@ -1373,7 +1373,7 @@ export function SectionStepPage({
           </div>
         )}
         {section === 'horoscope' && (
-          <label className="flex min-w-0 flex-col gap-1.5 text-xs font-semibold text-berry sm:col-span-2">
+          <label className="flex min-w-0 flex-col gap-1.5 text-xs font-semibold text-maroon sm:col-span-2">
             Horoscope file (optional)
             {existingHoroscopeFile && (
               <span className="font-normal break-all text-muted">
@@ -1538,11 +1538,11 @@ export function RegistrationReviewPage() {
       {sections.map((section) => (
         <Card key={section} className="registration-section-card space-y-3">
           <div className="flex items-center justify-between gap-3">
-            <h2 className="font-semibold text-berry capitalize">
+            <h2 className="font-semibold text-maroon capitalize">
               {section === 'nri' ? 'NRI details' : section}
             </h2>
             <Link
-              className="text-sm font-medium text-berry underline"
+              className="text-sm font-medium text-maroon underline"
               to={registrationStepPath(editSteps[section])}
             >
               Edit

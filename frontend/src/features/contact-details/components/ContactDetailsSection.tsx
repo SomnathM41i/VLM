@@ -37,7 +37,7 @@ function ContactRow({ label, value }: { label: string; value: ReactNode }) {
 
 function ContactLink({ href, icon, value }: { href: string; icon: ReactNode; value: string }) {
   return (
-    <a href={href} className="inline-flex items-center gap-1.5 font-semibold text-berry">
+    <a href={href} className="inline-flex items-center gap-1.5 font-semibold text-maroon">
       {icon}
       {value}
     </a>
@@ -63,7 +63,7 @@ function LockedCard({ title, description, action }: {
   return (
     <Card>
       <div className="flex items-start gap-3">
-        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-rose text-berry">
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
           <Lock className="size-4" aria-hidden="true" />
         </span>
         <div className="min-w-0">
@@ -79,7 +79,7 @@ function LockedCard({ title, description, action }: {
 const plansLink = (label: string) => (
   <Link
     to={routes.membership}
-    className="inline-flex h-11 w-full items-center justify-center rounded-full bg-gradient-to-r from-berry to-magenta px-4 text-sm font-semibold text-white shadow-brand hover:from-berry-dark hover:to-berry"
+    className="inline-flex h-11 w-full items-center justify-center rounded-full bg-maroon px-4 text-sm font-semibold text-white shadow-brand hover:bg-maroon-dark"
   >
     {label}
   </Link>

@@ -129,7 +129,7 @@ function ProfileEditContent() {
           <div className="space-y-4 pb-6">
             <Card className="registration-section-card space-y-2">
               <Badge tone="brand">Profile editor</Badge>
-              <h2 className="text-lg text-berry">Keep your profile current</h2>
+              <h2 className="text-lg text-maroon">Keep your profile current</h2>
               <p className="text-sm leading-relaxed text-muted">
                 Choose a section to update. Your current details load first, and
                 only supported profile fields are saved.
@@ -144,9 +144,9 @@ function ProfileEditContent() {
                     key={section.id}
                     type="button"
                     onClick={() => setSearchParams({ section: section.id })}
-                    className="group flex w-full items-center gap-3 rounded-card border border-line-strong bg-surface p-4 text-left shadow-soft transition hover:border-berry/30 hover:shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-berry/20"
+                    className="group flex w-full items-center gap-3 rounded-card border border-line-strong bg-surface p-4 text-left shadow-soft transition hover:border-gold hover:shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-maroon/20"
                   >
-                    <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-rose text-berry">
+                    <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
                       <Icon className="size-5" aria-hidden="true" />
                     </span>
                     <span className="min-w-0 flex-1">
@@ -158,7 +158,7 @@ function ProfileEditContent() {
                       </span>
                     </span>
                     <ChevronRight
-                      className="size-5 shrink-0 text-muted transition group-hover:translate-x-0.5 group-hover:text-berry"
+                      className="size-5 shrink-0 text-muted transition group-hover:translate-x-0.5 group-hover:text-maroon"
                       aria-hidden="true"
                     />
                   </button>

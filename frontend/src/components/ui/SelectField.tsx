@@ -34,17 +34,17 @@ export function SelectField({
 
   return (
     <div className={cn('flex min-w-0 flex-col gap-1.5', className)}>
-      <label htmlFor={fieldId} className="text-xs font-semibold text-berry">
+      <label htmlFor={fieldId} className="text-xs font-semibold text-maroon">
         {label}
       </label>
 
         <div
           className={cn(
-            'flex min-w-0 items-center gap-2 rounded-lg border bg-surface px-3 shadow-soft transition-colors hover:border-berry/30',
-            'focus-within:ring-2 focus-within:ring-berry/15',
+            'flex min-w-0 items-center gap-2 rounded-lg border bg-surface px-3 shadow-soft transition-colors hover:border-gold',
+            'focus-within:ring-2 focus-within:ring-gold/25',
           error
             ? 'border-danger/50 focus-within:border-danger'
-            : 'border-line-strong focus-within:border-berry',
+            : 'border-line-strong focus-within:border-maroon',
         )}
       >
         {leadingIcon ? (

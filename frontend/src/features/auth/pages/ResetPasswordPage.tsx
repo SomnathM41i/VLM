@@ -107,25 +107,25 @@ export function ResetPasswordPage() {
         <Link
           to={routes.login}
           aria-label="Back to login"
-          className="-ml-2 flex size-9 items-center justify-center rounded-full bg-white/80 text-berry shadow-sm backdrop-blur-sm transition hover:bg-white"
+          className="-ml-2 flex size-9 items-center justify-center rounded-full border border-gold/40 bg-white/85 text-maroon shadow-sm backdrop-blur-sm transition hover:bg-white"
         >
           <ChevronLeft className="size-5" aria-hidden="true" />
         </Link>
       </header>
 
       <div className="relative flex flex-1 flex-col justify-end pt-6 pb-8">
-        <div className="rounded-3xl border border-white/60 bg-white/85 p-6 shadow-card backdrop-blur-md">
+        <div className="rounded-3xl border border-gold/40 bg-white/92 p-6 shadow-lift backdrop-blur-md">
           {link.status === 'checking' ? (
             <div role="status" className="flex items-center gap-3 py-6 text-sm text-muted">
-              <Spinner className="size-5 text-berry" />
+              <Spinner className="size-5 text-maroon" />
               Checking your reset link…
             </div>
           ) : link.status === 'invalid' ? (
             <div role="alert">
-              <span className="flex size-11 items-center justify-center rounded-full bg-rose text-berry">
+              <span className="flex size-11 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
                 <TriangleAlert className="size-5" aria-hidden="true" />
               </span>
-              <h1 className="mt-4 text-2xl text-berry">
+              <h1 className="mt-4 font-display text-2xl font-bold text-maroon">
                 {checkFailed ? 'Could not check the link' : 'Link not valid'}
               </h1>
               <p className="mt-1.5 text-sm text-muted">{link.message}</p>
@@ -137,38 +137,38 @@ export function ResetPasswordPage() {
               ) : (
                 <Link
                   to={routes.forgotPassword}
-                  className="mt-6 flex h-12 items-center justify-center rounded-lg bg-berry text-sm font-semibold text-white"
+                  className="mt-6 flex h-12 items-center justify-center rounded-full bg-maroon text-sm font-semibold text-white shadow-brand transition hover:bg-maroon-dark"
                 >
                   Request a new link
                 </Link>
               )}
               <Link
                 to={routes.login}
-                className="mt-4 block text-center text-sm font-semibold text-berry"
+                className="mt-4 block text-center text-sm font-semibold text-maroon"
               >
                 Back to login
               </Link>
             </div>
           ) : link.status === 'done' ? (
             <div role="status">
-              <span className="flex size-11 items-center justify-center rounded-full bg-rose text-berry">
+              <span className="flex size-11 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
                 <CircleCheck className="size-5" aria-hidden="true" />
               </span>
-              <h1 className="mt-4 text-2xl text-berry">Password changed</h1>
+              <h1 className="mt-4 font-display text-2xl font-bold text-maroon">Password changed</h1>
               <p className="mt-1.5 text-sm text-muted">
                 Log in with your new password. This reset link no longer works.
               </p>
               <Link
                 to={routes.login}
                 replace
-                className="mt-6 flex h-12 items-center justify-center rounded-lg bg-berry text-sm font-semibold text-white"
+                className="mt-6 flex h-12 items-center justify-center rounded-full bg-maroon text-sm font-semibold text-white shadow-brand transition hover:bg-maroon-dark"
               >
                 Log in
               </Link>
             </div>
           ) : (
             <>
-              <h1 className="text-2xl text-berry">Set a new password</h1>
+              <h1 className="font-display text-2xl font-bold text-maroon">Set a new password</h1>
               <p className="mt-1.5 text-sm text-muted">
                 {link.name ? `${link.name}, choose` : 'Choose'} a new password for{' '}
                 {link.profileId ? <span className="font-semibold text-ink">{link.profileId}</span> : 'your account'}.

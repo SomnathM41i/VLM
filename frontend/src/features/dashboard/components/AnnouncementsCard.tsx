@@ -33,7 +33,7 @@ interface AnnouncementsCardProps {
 export function AnnouncementsCard({ announcements }: AnnouncementsCardProps) {
   return (
     <Card flush>
-      <h2 className="border-b border-line px-5 py-3.5 text-base text-berry">
+      <h2 className="border-b border-line px-5 py-3.5 text-base text-maroon">
         Notifications
       </h2>
 

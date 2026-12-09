@@ -71,14 +71,14 @@ export function ProfileBiodataPage() {
     <SectionState title="Biodata" status={status} error={error} reload={reload} skeletonRows={4} alwaysShowChildren>
       <div className="space-y-4">
         <Card className="space-y-3">
-          <h2 className="text-sm font-semibold text-berry">Upload biodata</h2>
+          <h2 className="text-sm font-semibold text-maroon">Upload biodata</h2>
           <input
             ref={fileInputRef}
             type="file"
             aria-label="Choose biodata file"
             accept="application/pdf,image/*"
             onChange={(event) => setFile(event.target.files?.[0] ?? null)}
-            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-rose file:px-3 file:py-2 file:text-xs file:font-semibold file:text-berry"
+            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-blush file:px-3 file:py-2 file:text-xs file:font-semibold file:text-maroon"
           />
           {file ? <p className="text-xs text-muted">Selected: {file.name}</p> : null}
           <Button
@@ -93,7 +93,7 @@ export function ProfileBiodataPage() {
 
         {biodata.available && biodata.url ? (
           <Card className="flex flex-col items-center gap-3 text-center">
-            <span className="flex size-14 items-center justify-center rounded-full bg-rose text-berry">
+            <span className="flex size-14 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
               <FileText className="size-7" aria-hidden="true" />
             </span>
             <div>

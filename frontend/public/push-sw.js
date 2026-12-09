@@ -31,7 +31,7 @@ self.addEventListener('push', (event) => {
   }
 
   event.waitUntil(
-    self.registration.showNotification(data.title || 'Vivaah Journey', {
+    self.registration.showNotification(data.title || 'Veershaiv Lingayat Matrimony', {
       body: data.body || '',
       icon: ICON,
       badge: ICON,

@@ -11,7 +11,7 @@ export function Card({ flush = false, className, children, ...rest }: CardProps)
   return (
     <div
       className={cn(
-        'rounded-card border border-line bg-surface shadow-soft',
+        'rounded-card border border-line bg-surface shadow-card',
         !flush && 'p-[var(--card-padding)]',
         className,
       )}

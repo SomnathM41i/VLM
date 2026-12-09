@@ -160,7 +160,7 @@ export function MatchesPage() {
                 <button
                   type="button"
                   onClick={() => setMoreError(null)}
-                  className="rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-berry hover:bg-rose"
+                  className="rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-maroon hover:bg-blush"
                 >
                   Retry
                 </button>
@@ -170,11 +170,11 @@ export function MatchesPage() {
           </>
         ) : (
           <div className="rounded-2xl border border-line bg-white px-5 py-10 text-center text-sm text-muted">
-            <HeartHandshake className="mx-auto mb-3 size-7 text-berry" aria-hidden="true" />
+            <HeartHandshake className="mx-auto mb-3 size-7 text-maroon" aria-hidden="true" />
             <p>No matches yet.</p>
             <Link
               to={routes.search}
-              className="mt-2 inline-block text-xs font-semibold text-berry hover:text-berry-dark"
+              className="mt-2 inline-block text-xs font-semibold text-maroon hover:text-maroon-dark"
             >
               Search profiles
             </Link>

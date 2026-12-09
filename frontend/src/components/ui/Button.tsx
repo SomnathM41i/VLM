@@ -9,14 +9,14 @@ type Size = 'sm' | 'md' | 'lg'
 const base =
   'inline-flex items-center justify-center gap-2 rounded-full font-semibold transition ' +
   'duration-200 select-none disabled:cursor-not-allowed disabled:opacity-55 ' +
-  'active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2'
+  'active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold'
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-gradient-to-r from-berry to-magenta text-white shadow-brand hover:from-berry-dark hover:to-berry',
-  secondary: 'bg-rose text-berry hover:bg-rose-dark',
-  outline: 'border border-line-strong text-berry hover:border-berry/40 hover:bg-rose',
-  ghost: 'text-berry hover:bg-rose',
+    'bg-maroon text-white shadow-brand hover:bg-maroon-dark',
+  secondary: 'bg-blush text-maroon hover:bg-blush-dark',
+  outline: 'border border-gold/60 bg-surface text-maroon hover:border-gold hover:bg-ivory',
+  ghost: 'text-maroon hover:bg-blush',
 }
 
 const sizes: Record<Size, string> = {

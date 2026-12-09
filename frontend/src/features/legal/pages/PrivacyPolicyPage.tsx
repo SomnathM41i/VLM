@@ -2,14 +2,14 @@ import { ScreenHeader } from '@/components/navigation/ScreenHeader'
 
 export function PrivacyPolicyPage() {
   return (
-    <div className="flex h-dvh flex-col bg-cream">
+    <div className="flex h-dvh flex-col bg-ivory">
       <ScreenHeader title="Privacy Policy" />
       <main tabIndex={0} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4 pb-safe">
         <div className="mx-auto max-w-lg space-y-4 rounded-2xl border border-line bg-white p-4 text-sm leading-relaxed text-ink">
           <section className="space-y-2">
             <h2 className="text-base font-semibold">1. Introduction</h2>
             <p>
-              Vivaah Journey is committed to protecting your privacy. This Privacy Policy
+              Veershaiv Lingayat Matrimony is committed to protecting your privacy. This Privacy Policy
               explains how we collect, use, disclose, and safeguard your information when you use our
               matrimonial service.
             </p>

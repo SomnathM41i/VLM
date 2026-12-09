@@ -1,8 +1,16 @@
-/** Public business details for the Vivaah Journey centre. */
+/** Public business details for Veershaiv Lingayat Matrimony. */
 export const business = {
-  name: 'Vivaah Journey',
+  name: 'Veershaiv Lingayat Matrimony',
+  /** Short form for tight spaces (installed-app label, notifications). */
+  shortName: 'VL Matrimony',
+  /** The two tiers of the logo's wordmark. */
+  wordmark: {
+    primary: 'Veershaiv Lingayat',
+    secondary: 'Matrimony',
+  },
   tagline: 'योग्य नात्यांची विश्वासार्ह सुरुवात',
   subBrand: 'वधू वर सूचक केंद्र',
+  community: 'Veershaiv Lingayat',
   since: 2013,
   address: {
     line1: 'Shop No. 52, Mahasul Bhavan',

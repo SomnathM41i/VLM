@@ -2,15 +2,15 @@ import { ScreenHeader } from '@/components/navigation/ScreenHeader'
 
 export function DisclaimerPage() {
   return (
-    <div className="flex h-dvh flex-col bg-cream">
+    <div className="flex h-dvh flex-col bg-ivory">
       <ScreenHeader title="Disclaimer" />
       <main tabIndex={0} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4 pb-safe">
         <div className="mx-auto max-w-lg space-y-4 rounded-2xl border border-line bg-white p-4 text-sm leading-relaxed text-ink">
           <section className="space-y-2">
             <h2 className="text-base font-semibold">Disclaimer</h2>
             <p>
-              Vivaah Journey is an online matrimonial platform designed to help
-              members find suitable life partners within the Maratha community.
+              Veershaiv Lingayat Matrimony is an online matrimonial platform designed to help
+              members find suitable life partners within the Veershaiv Lingayat community.
             </p>
           </section>
 
@@ -60,7 +60,7 @@ export function DisclaimerPage() {
           <section className="space-y-2">
             <h2 className="text-base font-semibold">6. Limitation of Liability</h2>
             <p>
-              Vivaah Journey shall not be liable for any damages, losses, or harms arising from
+              Veershaiv Lingayat Matrimony shall not be liable for any damages, losses, or harms arising from
               the use of this platform, including but not limited to fraudulent profiles, misuse
               of information, or failed relationships.
             </p>

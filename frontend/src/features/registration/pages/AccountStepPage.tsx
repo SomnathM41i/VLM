@@ -515,7 +515,7 @@ export function AccountStepPage() {
       <div className="space-y-5">
         <Card className="registration-section-card space-y-4">
           <div className="flex items-center justify-between">
-            <h2 className="text-base font-semibold text-berry">Profile type</h2>
+            <h2 className="text-base font-semibold text-maroon">Profile type</h2>
             <Badge tone="brand">
               Step 1 of {registrationStepsFor(form.profile_location_type).length}
             </Badge>
@@ -532,8 +532,8 @@ export function AccountStepPage() {
                 className={cn(
                   'h-11 rounded-full text-sm font-semibold transition',
                   form.profile_location_type === option
-                    ? 'bg-berry text-white'
-                    : 'bg-rose text-berry hover:bg-rose-dark',
+                    ? 'bg-maroon text-white'
+                    : 'bg-blush text-maroon hover:bg-blush-dark',
                 )}
               >
                 {option}
@@ -543,7 +543,7 @@ export function AccountStepPage() {
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Personal details</h2>
+          <h2 className="text-base font-semibold text-maroon">Personal details</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <TextField
               label="First name"
@@ -665,7 +665,7 @@ export function AccountStepPage() {
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">
+          <h2 className="text-base font-semibold text-maroon">
             Religion and community
           </h2>
           <div className="grid gap-3 sm:grid-cols-2">
@@ -701,7 +701,7 @@ export function AccountStepPage() {
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Contact and login</h2>
+          <h2 className="text-base font-semibold text-maroon">Contact and login</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <TextField
               label="Email"
@@ -776,15 +776,15 @@ export function AccountStepPage() {
             }
             aria-invalid={errors.terms_accepted ? true : undefined}
             aria-describedby={errors.terms_accepted ? 'terms-accepted-error' : undefined}
-            className="mt-0.5 size-4 shrink-0 accent-berry focus-visible:outline-berry"
+            className="mt-0.5 size-4 shrink-0 accent-maroon focus-visible:outline-maroon"
           />
           <span>
             I agree to the{' '}
-            <a href={`${import.meta.env.BASE_URL}terms-and-conditions`} target="_blank" rel="noopener noreferrer" className="text-berry underline">
+            <a href={`${import.meta.env.BASE_URL}terms-and-conditions`} target="_blank" rel="noopener noreferrer" className="text-maroon underline">
               Terms and Conditions
             </a>{' '}
             and{' '}
-            <a href={`${import.meta.env.BASE_URL}privacy-policy`} target="_blank" rel="noopener noreferrer" className="text-berry underline">
+            <a href={`${import.meta.env.BASE_URL}privacy-policy`} target="_blank" rel="noopener noreferrer" className="text-maroon underline">
               Privacy Policy
             </a>
             .

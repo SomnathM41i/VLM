@@ -15,7 +15,7 @@ function PhotoTile({ photo }: { photo: GalleryPhoto }) {
 
   if (failed) {
     return (
-      <span className="flex aspect-3/4 items-center justify-center rounded-md bg-cream-dark text-muted">
+      <span className="flex aspect-3/4 items-center justify-center rounded-md bg-ivory-dark text-muted">
         <ImageOff className="size-6" aria-hidden="true" />
       </span>
     )

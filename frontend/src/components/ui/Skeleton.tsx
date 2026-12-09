@@ -16,7 +16,7 @@ export function Skeleton({ className }: SkeletonProps) {
     <span
       aria-hidden="true"
       className={cn(
-        'block bg-gradient-to-r from-berry/8 via-berry/14 to-berry/8 ' +
+        'block bg-gradient-to-r from-gold/10 via-gold/20 to-gold/10 ' +
           'animate-shimmer bg-[length:200%_100%]',
         className,
       )}

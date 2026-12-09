@@ -5,13 +5,13 @@ import { promoBanners } from '@/features/dashboard/config/banners'
 import { cn } from '@/lib/cn'
 
 const toneStyles = {
-  brand: 'bg-berry text-white',
-  rose: 'bg-rose text-berry',
+  brand: 'border border-gold/40 bg-maroon text-white',
+  blush: 'border border-gold/30 bg-blush text-maroon',
 } as const
 
 const iconStyles = {
-  brand: 'bg-white/15 text-white',
-  rose: 'bg-white text-berry',
+  brand: 'bg-white/10 text-gold ring-1 ring-gold/40',
+  blush: 'bg-white text-gold-dark ring-1 ring-gold/40',
 } as const
 
 /** Horizontally scrolling promotional banners, driven by `promoBanners`. */
@@ -43,7 +43,7 @@ export function PromoRail() {
               <p
                 className={cn(
                   'mt-1 flex-1 text-2xs leading-relaxed',
-                  banner.tone === 'brand' ? 'text-white/75' : 'text-berry/70',
+                  banner.tone === 'brand' ? 'text-white/75' : 'text-maroon/70',
                 )}
               >
                 {banner.description}

@@ -144,15 +144,15 @@ export function NotificationsPage() {
                     type="button"
                     onClick={() => open(item)}
                     className={cn(
-                      'flex w-full items-start gap-3 px-[var(--card-padding)] py-3.5 text-left transition hover:bg-rose/60',
-                      !item.seen && 'bg-rose/40',
+                      'flex w-full items-start gap-3 px-[var(--card-padding)] py-3.5 text-left transition hover:bg-blush/60',
+                      !item.seen && 'bg-blush/40',
                     )}
                   >
                     <span
                       aria-hidden="true"
                       className={cn(
                         'mt-1.5 size-2 shrink-0 rounded-full',
-                        item.seen ? 'bg-transparent' : 'bg-berry',
+                        item.seen ? 'bg-transparent' : 'bg-maroon',
                       )}
                     />
                     <span className="min-w-0 flex-1">
@@ -192,7 +192,7 @@ export function NotificationsPage() {
               type="button"
               disabled={pendingMore}
               onClick={loadMore}
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-berry hover:bg-rose disabled:opacity-55"
+              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-maroon hover:bg-blush disabled:opacity-55"
             >
               {pendingMore ? <Spinner className="size-3.5" label="Loading more" /> : null}
               {pendingMore ? 'Loading…' : moreError ? 'Retry' : 'Load more'}

@@ -111,7 +111,7 @@ export function MultiSelectField({
 
   return (
     <div ref={containerRef} className={cn('relative flex min-w-0 flex-col gap-1.5')}>
-      <label id={`${fieldId}-label`} className="text-xs font-semibold text-berry">
+      <label id={`${fieldId}-label`} className="text-xs font-semibold text-maroon">
         {label}
       </label>
 
@@ -125,11 +125,11 @@ export function MultiSelectField({
         disabled={disabled}
         onClick={() => setOpen((current) => !current)}
         className={cn(
-          'flex min-h-[var(--control-height)] min-w-0 w-full items-center gap-2 rounded-lg border bg-surface px-3 py-2 text-left shadow-soft transition-colors hover:border-berry/30',
-          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-berry/15',
+          'flex min-h-[var(--control-height)] min-w-0 w-full items-center gap-2 rounded-lg border bg-surface px-3 py-2 text-left shadow-soft transition-colors hover:border-gold',
+          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/25',
           error
             ? 'border-danger/50 focus-visible:border-danger'
-            : 'border-line-strong focus-visible:border-berry',
+            : 'border-line-strong focus-visible:border-maroon',
           disabled && 'cursor-not-allowed opacity-60',
         )}
       >
@@ -161,13 +161,13 @@ export function MultiSelectField({
                   key={option.value}
                   role="option"
                   aria-selected={checked}
-                  className="flex min-w-0 cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-sm text-ink hover:bg-cream"
+                  className="flex min-w-0 cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-sm text-ink hover:bg-ivory"
                 >
                   <input
                     type="checkbox"
                     checked={checked}
                     onChange={() => toggle(option.value)}
-                    className="size-4 rounded border-line-strong"
+                    className="size-4 rounded border-line-strong accent-maroon"
                   />
                   <span className="min-w-0 flex-1 truncate">{option.label}</span>
                 </label>

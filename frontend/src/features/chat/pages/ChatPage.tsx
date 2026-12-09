@@ -49,7 +49,7 @@ export function ChatPage() {
           type="button"
           aria-label="Go back"
           onClick={() => void navigate(-1)}
-          className="flex size-10 shrink-0 items-center justify-center rounded-full text-berry hover:bg-rose"
+          className="flex size-10 shrink-0 items-center justify-center rounded-full text-maroon hover:bg-blush"
         >
           <ChevronLeft className="size-5" />
         </button>
@@ -65,7 +65,7 @@ export function ChatPage() {
           type="button"
           aria-label="Call Swati"
           onClick={() => toast.info('Calling will be available when your account is connected')}
-          className="flex size-10 items-center justify-center rounded-full text-berry hover:bg-rose"
+          className="flex size-10 items-center justify-center rounded-full text-maroon hover:bg-blush"
         >
           <Phone className="size-[18px]" />
         </button>
@@ -73,7 +73,7 @@ export function ChatPage() {
           type="button"
           aria-label="More conversation options"
           onClick={() => toast.info('Conversation options will be available soon')}
-          className="flex size-10 items-center justify-center rounded-full text-berry hover:bg-rose"
+          className="flex size-10 items-center justify-center rounded-full text-maroon hover:bg-blush"
         >
           <EllipsisVertical className="size-[18px]" />
         </button>
@@ -84,13 +84,13 @@ export function ChatPage() {
         aria-live="polite"
         className="flex min-h-0 flex-1 flex-col gap-2.5 overflow-y-auto overscroll-y-contain px-3 py-3"
       >
-        <p className="mx-auto max-w-[92%] rounded-full bg-cream-dark px-3 py-1 text-center text-[10px] text-muted">
+        <p className="mx-auto max-w-[92%] rounded-full bg-ivory-dark px-3 py-1 text-center text-[10px] text-muted">
           Messaging will be available once your account is connected.
         </p>
         {messages.map((message, index) => (
           <div
             key={`${message.time}-${index}`}
-            className={`max-w-[82%] rounded-2xl px-3 py-2.5 shadow-soft ${message.own ? 'self-end rounded-br-md bg-[#e9f4df] text-ink' : 'self-start rounded-bl-md bg-white text-ink'}`}
+            className={`max-w-[82%] rounded-2xl px-3 py-2.5 shadow-soft ${message.own ? 'self-end rounded-br-md bg-blush text-ink ring-1 ring-gold/25' : 'self-start rounded-bl-md bg-white text-ink ring-1 ring-line'}`}
           >
             <p className="text-[13px] leading-[1.55]">{message.text}</p>
             <p className="mt-0.5 text-right text-[9px] text-muted">{message.time}</p>
@@ -101,7 +101,7 @@ export function ChatPage() {
 
       <form
         onSubmit={sendMessage}
-        className="flex shrink-0 items-center gap-2 border-t border-line bg-white px-3 py-2.5 pb-safe"
+        className="flex shrink-0 items-center gap-2 border-t border-gold/30 bg-white px-3 py-2.5 pb-safe"
       >
         <div className="flex h-10 min-w-0 flex-1 items-center rounded-full border border-line bg-white pl-3.5 pr-1.5">
           <input
@@ -115,7 +115,7 @@ export function ChatPage() {
             type="button"
             aria-label="Add emoji"
             onClick={() => setDraft((value) => `${value}😊`)}
-            className="flex size-8 shrink-0 items-center justify-center rounded-full text-muted hover:bg-rose hover:text-berry"
+            className="flex size-8 shrink-0 items-center justify-center rounded-full text-muted hover:bg-blush hover:text-maroon"
           >
             <Smile className="size-[18px]" />
           </button>
@@ -124,7 +124,7 @@ export function ChatPage() {
           type="submit"
           aria-label="Send message"
           disabled={!draft.trim()}
-          className="flex size-10 shrink-0 items-center justify-center rounded-full bg-berry text-white shadow-soft transition hover:bg-berry-dark disabled:opacity-70"
+          className="flex size-10 shrink-0 items-center justify-center rounded-full bg-maroon text-white shadow-soft transition hover:bg-maroon-dark disabled:opacity-70"
         >
           <Send className="size-[17px]" />
         </button>

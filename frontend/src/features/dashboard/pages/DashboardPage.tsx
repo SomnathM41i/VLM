@@ -62,7 +62,7 @@ export function DashboardPage() {
               action={
                 <Link
                   to={`${routes.search}?gender=${gender}`}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-berry"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-maroon"
                 >
                   View all
                   <ArrowRight className="size-3.5" aria-hidden="true" />

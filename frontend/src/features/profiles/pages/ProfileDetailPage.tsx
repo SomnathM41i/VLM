@@ -76,12 +76,12 @@ function SectionBlock({ section }: { section: PublicProfileSection }) {
 function DetailSkeleton() {
   return (
     <div className="animate-pulse">
-      <div className="aspect-[4/5] max-h-[62vh] w-full bg-rose" />
+      <div className="aspect-[4/5] max-h-[62vh] w-full bg-blush" />
       <div className="space-y-3 px-4 pt-4">
-        <div className="h-4 w-1/2 rounded bg-rose" />
-        <div className="h-3 w-2/3 rounded bg-rose/70" />
-        <div className="h-40 rounded-2xl bg-rose/50" />
-        <div className="h-40 rounded-2xl bg-rose/40" />
+        <div className="h-4 w-1/2 rounded bg-blush" />
+        <div className="h-3 w-2/3 rounded bg-blush/70" />
+        <div className="h-40 rounded-2xl bg-blush/50" />
+        <div className="h-40 rounded-2xl bg-blush/40" />
       </div>
     </div>
   )
@@ -176,7 +176,7 @@ export function ProfileDetailPage() {
             onRetry={retry}
           />
           <div className="mt-4 text-center">
-            <Link to={routes.home} className="text-xs font-semibold text-berry">
+            <Link to={routes.home} className="text-xs font-semibold text-maroon">
               Back to dashboard
             </Link>
           </div>
@@ -242,8 +242,8 @@ export function ProfileDetailPage() {
               className={cn(
                 'inline-flex size-9 items-center justify-center rounded-full border transition active:scale-95',
                 saved
-                  ? 'border-berry bg-berry text-white'
-                  : 'border-line bg-white text-berry',
+                  ? 'border-maroon bg-maroon text-white'
+                  : 'border-gold/40 bg-white text-maroon',
               )}
             >
               <Bookmark className="size-4.5" fill={saved ? 'currentColor' : 'none'} />
@@ -265,7 +265,7 @@ export function ProfileDetailPage() {
             aria-label={profile.photoUrl ? 'View full photo' : undefined}
             className="block w-full text-left"
           >
-            <div className="relative aspect-[4/5] max-h-[62vh] w-full overflow-hidden bg-gradient-to-br from-rose to-rose-dark">
+            <div className="relative aspect-[4/5] max-h-[62vh] w-full overflow-hidden bg-gradient-to-br from-ivory to-blush-dark">
               {profile.photoUrl ? (
                 <img
                   src={profile.photoUrl}
@@ -274,7 +274,7 @@ export function ProfileDetailPage() {
                   className="size-full object-cover object-top"
                 />
               ) : (
-                <div className="flex size-full flex-col items-center justify-center gap-2 text-berry">
+                <div className="flex size-full flex-col items-center justify-center gap-2 text-maroon">
                   <span className="text-6xl font-semibold">
                     {profile.name.slice(0, 1)}
                   </span>
@@ -282,7 +282,7 @@ export function ProfileDetailPage() {
                 </div>
               )}
 
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent px-4 pt-16 pb-4">
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-maroon-deep/90 via-maroon-deep/45 to-transparent px-4 pt-16 pb-4">
                 <h2 className="text-xl font-semibold text-white drop-shadow-sm">
                   {profile.name}
                 </h2>
@@ -342,12 +342,12 @@ export function ProfileDetailPage() {
       </main>
 
       {isOwnProfile ? null : (
-        <footer className="shrink-0 border-t border-line bg-white px-4 py-3">
+        <footer className="shrink-0 border-t border-gold/30 bg-white px-4 py-3">
           <button
             type="button"
             onClick={() => void handleSendInterest()}
             disabled={interestSent || sendingInterest}
-            className="inline-flex h-11 w-full items-center justify-center gap-1.5 rounded-full border border-berry px-4 text-sm font-semibold text-berry hover:bg-rose disabled:cursor-not-allowed disabled:opacity-55"
+            className="inline-flex h-11 w-full items-center justify-center gap-1.5 rounded-full border border-maroon px-4 text-sm font-semibold text-maroon hover:bg-blush disabled:cursor-not-allowed disabled:opacity-55"
           >
             <Heart className="size-4" />
             {interestSent

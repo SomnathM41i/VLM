@@ -41,8 +41,8 @@ interface CheckoutSheetProps {
  */
 type CheckoutStatus = 'idle' | 'processing' | 'success' | 'unconfirmed' | 'error'
 
-/** Brand berry (--color-berry), for Razorpay's own window, which cannot read our CSS tokens. */
-const RAZORPAY_THEME = '#A8084C'
+/** Brand maroon (--color-maroon), for Razorpay's own window, which cannot read our CSS tokens. */
+const RAZORPAY_THEME = '#8B0015'
 
 /**
  * Membership checkout sheet.
@@ -264,7 +264,7 @@ export function CheckoutSheet({ plan, demo, onClose }: CheckoutSheetProps) {
             </Button>
             <a
               href={business.phoneHref}
-              className="mt-3 inline-block text-sm font-semibold text-berry"
+              className="mt-3 inline-block text-sm font-semibold text-maroon"
             >
               Call {business.phone}
             </a>
@@ -285,7 +285,7 @@ export function CheckoutSheet({ plan, demo, onClose }: CheckoutSheetProps) {
                 aria-label="Close checkout"
                 onClick={onClose}
                 disabled={locked}
-                className="inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-line text-muted transition hover:bg-cream disabled:opacity-50"
+                className="inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-line text-muted transition hover:bg-ivory disabled:opacity-50"
               >
                 <X className="size-4.5" aria-hidden="true" />
               </button>
@@ -294,7 +294,7 @@ export function CheckoutSheet({ plan, demo, onClose }: CheckoutSheetProps) {
             <div className="mt-4 rounded-2xl border border-line bg-white p-4">
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
-                  <p className="text-sm font-semibold text-berry">{title}</p>
+                  <p className="text-sm font-semibold text-maroon">{title}</p>
                   <p className="mt-0.5 text-xs text-muted">{planMeta(plan)}</p>
                 </div>
                 <p className="shrink-0 text-xl font-bold tracking-tight text-ink">
@@ -310,7 +310,7 @@ export function CheckoutSheet({ plan, demo, onClose }: CheckoutSheetProps) {
             </div>
 
             {user ? (
-              <div className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-line bg-cream/60 px-3 py-2.5 text-xs">
+              <div className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-line bg-ivory/60 px-3 py-2.5 text-xs">
                 <span className="shrink-0 text-muted">Paying as</span>
                 <span className="min-w-0 truncate font-semibold text-ink">
                   {user.name}
@@ -381,7 +381,7 @@ export function CheckoutSheet({ plan, demo, onClose }: CheckoutSheetProps) {
             </p>
             <p className="mt-2 text-center text-2xs text-muted">
               Prefer to pay at the centre?{' '}
-              <a href={business.phoneHref} className="font-semibold text-berry">
+              <a href={business.phoneHref} className="font-semibold text-maroon">
                 Call {business.phone}
               </a>
             </p>

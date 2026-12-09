@@ -26,7 +26,7 @@ export function EmptyState({
         className,
       )}
     >
-      <span className="mb-3 flex size-12 items-center justify-center rounded-full bg-rose text-berry">
+      <span className="mb-3 flex size-12 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
         {icon}
       </span>
       <p className="text-sm font-semibold text-ink">{title}</p>

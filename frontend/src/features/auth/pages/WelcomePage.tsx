@@ -1,7 +1,7 @@
 import { ArrowRight, Heart, ShieldCheck, Users } from 'lucide-react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
-import { BrandLogo } from '@/components/brand/Brand'
+import { BrandDivider, BrandLogo } from '@/components/brand/Brand'
 import { Button } from '@/components/ui/Button'
 import { business } from '@/config/business'
 import { routes } from '@/config/routes'
@@ -16,16 +16,17 @@ export function WelcomePage() {
           ✿
         </div>
         <h1 className="relative">
-          <BrandLogo width={240} className="h-auto w-56 sm:w-64" />
+          <BrandLogo width={192} className="h-auto w-40 min-[400px]:w-48 sm:w-52" />
         </h1>
+        <BrandDivider className="relative mt-3 w-48" />
         <p
-          className="relative mt-3 text-2xs font-semibold tracking-[0.18em] text-berry/80"
+          className="relative mt-2 text-2xs font-semibold tracking-[0.18em] text-maroon"
           lang="mr"
         >
           {business.subBrand}
         </p>
         <p
-          className="relative mt-3 max-w-sm text-base leading-relaxed text-ink"
+          className="relative mt-2 max-w-sm text-base leading-relaxed text-ink"
           lang="mr"
         >
           {business.tagline}
@@ -39,9 +40,9 @@ export function WelcomePage() {
           ].map(({ icon: Icon, label }) => (
             <div
               key={label}
-              className="flex flex-col items-center gap-1.5 rounded-xl border border-line bg-white/85 px-2 py-3 text-2xs font-medium text-muted"
+              className="flex flex-col items-center gap-1.5 rounded-xl border border-gold/30 bg-white/90 px-2 py-3 text-2xs font-medium text-ink shadow-soft"
             >
-              <Icon className="size-5 text-magenta" aria-hidden="true" />
+              <Icon className="size-5 text-gold-dark" aria-hidden="true" />
               {label}
             </div>
           ))}

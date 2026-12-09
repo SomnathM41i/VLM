@@ -58,40 +58,40 @@ export function ForgotPasswordPage() {
         <Link
           to={routes.login}
           aria-label="Back to login"
-          className="-ml-2 flex size-9 items-center justify-center rounded-full bg-white/80 text-berry shadow-sm backdrop-blur-sm transition hover:bg-white"
+          className="-ml-2 flex size-9 items-center justify-center rounded-full border border-gold/40 bg-white/85 text-maroon shadow-sm backdrop-blur-sm transition hover:bg-white"
         >
           <ChevronLeft className="size-5" aria-hidden="true" />
         </Link>
       </header>
 
       <div className="relative flex flex-1 flex-col justify-end pt-6 pb-8">
-        <div className="rounded-3xl border border-white/60 bg-white/85 p-6 shadow-card backdrop-blur-md">
+        <div className="rounded-3xl border border-gold/40 bg-white/92 p-6 shadow-lift backdrop-blur-md">
           {confirmation ? (
             <div role="status">
-              <span className="flex size-11 items-center justify-center rounded-full bg-rose text-berry">
+              <span className="flex size-11 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
                 <MailCheck className="size-5" aria-hidden="true" />
               </span>
-              <h1 className="mt-4 text-2xl text-berry">Check your email</h1>
+              <h1 className="mt-4 font-display text-2xl font-bold text-maroon">Check your email</h1>
               <p className="mt-1.5 text-sm text-muted">{confirmation}</p>
               <p className="mt-1 text-sm break-words text-ink">{trimmedEmail}</p>
 
               <Link
                 to={routes.login}
-                className="mt-6 block text-center text-sm font-semibold text-berry"
+                className="mt-6 block text-center text-sm font-semibold text-maroon"
               >
                 Back to login
               </Link>
               <button
                 type="button"
                 onClick={() => setConfirmation(null)}
-                className="mt-3 block w-full text-center text-xs text-muted hover:text-berry"
+                className="mt-3 block w-full text-center text-xs text-muted hover:text-maroon"
               >
                 Use a different email
               </button>
             </div>
           ) : (
             <>
-              <h1 className="text-2xl text-berry">Forgot password?</h1>
+              <h1 className="font-display text-2xl font-bold text-maroon">Forgot password?</h1>
               <p className="mt-1.5 text-sm text-muted">
                 Enter the email registered with your account.
               </p>
@@ -124,7 +124,7 @@ export function ForgotPasswordPage() {
 
               <p className="mt-6 text-center text-xs text-muted">
                 Remembered your password?{' '}
-                <Link to={routes.login} className="font-semibold text-berry">
+                <Link to={routes.login} className="font-semibold text-maroon">
                   Log in
                 </Link>
               </p>

@@ -2,14 +2,14 @@ import { ScreenHeader } from '@/components/navigation/ScreenHeader'
 
 export function TermsConditionsPage() {
   return (
-    <div className="flex h-dvh flex-col bg-cream">
+    <div className="flex h-dvh flex-col bg-ivory">
       <ScreenHeader title="Terms and Conditions" />
       <main tabIndex={0} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4 pb-safe">
         <div className="mx-auto max-w-lg space-y-4 rounded-2xl border border-line bg-white p-4 text-sm leading-relaxed text-ink">
           <section className="space-y-2">
             <h2 className="text-base font-semibold">1. Acceptance of Terms</h2>
             <p>
-              By accessing and using Vivaah Journey matrimonial services, you accept
+              By accessing and using Veershaiv Lingayat Matrimony matrimonial services, you accept
               and agree to be bound by the terms and provisions of this agreement.
             </p>
           </section>
@@ -80,7 +80,7 @@ export function TermsConditionsPage() {
           <section className="space-y-2">
             <h2 className="text-base font-semibold">9. Limitation of Liability</h2>
             <p>
-              Vivaah Journey shall not be liable for any direct, indirect, incidental, or
+              Veershaiv Lingayat Matrimony shall not be liable for any direct, indirect, incidental, or
               consequential damages arising from the use of this service.
             </p>
           </section>

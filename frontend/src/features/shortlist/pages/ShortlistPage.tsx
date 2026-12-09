@@ -138,11 +138,11 @@ export function ShortlistPage() {
             key={key}
             type="button"
             onClick={() => changeTab(key)}
-            className={`relative font-semibold ${tab === key ? 'text-berry' : 'text-muted'}`}
+            className={`relative font-semibold ${tab === key ? 'text-maroon' : 'text-muted'}`}
           >
             {label}
             {tab === key ? (
-              <span className="absolute inset-x-8 bottom-0 h-0.5 rounded-full bg-berry" />
+              <span className="absolute inset-x-8 bottom-0 h-0.5 rounded-full bg-maroon" />
             ) : null}
           </button>
         ))}
@@ -169,7 +169,7 @@ export function ShortlistPage() {
               'Save profiles you like to find them here.',
               <Link
                 to={routes.home}
-                className="text-xs font-semibold text-berry hover:text-berry-dark"
+                className="text-xs font-semibold text-maroon hover:text-maroon-dark"
               >
                 Browse matches
               </Link>,

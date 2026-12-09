@@ -20,7 +20,7 @@ export function SuccessStories({ stories }: SuccessStoriesProps) {
         action={
           <Link
             to={routes.successStories}
-            className="text-xs font-semibold text-berry hover:text-berry-dark"
+            className="text-xs font-semibold text-maroon hover:text-maroon-dark"
           >
             View all
           </Link>
@@ -32,11 +32,11 @@ export function SuccessStories({ stories }: SuccessStoriesProps) {
           <li key={story.id}>
             <Card className="relative overflow-hidden">
               <Quote
-                className="absolute top-4 right-4 size-6 text-rose"
+                className="absolute top-4 right-4 size-6 text-blush"
                 aria-hidden="true"
               />
               <p className="pr-8 text-sm leading-relaxed text-ink">“{story.quote}”</p>
-              <p className="mt-3 text-xs font-semibold text-berry">{story.couple}</p>
+              <p className="mt-3 text-xs font-semibold text-maroon">{story.couple}</p>
               <p className="mt-0.5 text-2xs text-muted">
                 {story.place} · {story.year}
               </p>

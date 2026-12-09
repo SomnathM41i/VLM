@@ -120,7 +120,7 @@ function FilterRow({ label, icon: Icon, value, anyLabel, options, disabled, onCh
   return (
     <label className="grid min-h-[3.35rem] grid-cols-[minmax(0,1fr)_minmax(0,0.92fr)] items-center gap-3">
       <span className="flex min-w-0 items-center gap-3 text-[13px] text-ink">
-        <Icon className="size-[18px] shrink-0 text-[#5f5b5c]" strokeWidth={1.7} />
+        <Icon className="size-[18px] shrink-0 text-gold-dark" strokeWidth={1.7} />
         <span className="truncate">{label}</span>
       </span>
       <span className="relative">
@@ -128,7 +128,7 @@ function FilterRow({ label, icon: Icon, value, anyLabel, options, disabled, onCh
           value={value}
           disabled={disabled}
           onChange={(event) => onChange(event.target.value)}
-          className="h-10 w-full appearance-none rounded-xl border border-[#eee9e7] bg-white pr-8 pl-3 text-[13px] text-ink outline-none focus:border-berry/50 disabled:opacity-55"
+          className="h-10 w-full appearance-none rounded-xl border border-line-strong bg-white pr-8 pl-3 text-[13px] text-ink outline-none focus:border-maroon focus:ring-2 focus:ring-gold/25 disabled:opacity-55"
         >
           {anyLabel ? <option value="">{anyLabel}</option> : null}
           {options.map((option) => (
@@ -385,7 +385,7 @@ export function SearchPage() {
               <button
                 type="button"
                 onClick={() => setOptionsNonce((value) => value + 1)}
-                className="shrink-0 font-semibold text-berry"
+                className="shrink-0 font-semibold text-maroon"
               >
                 Retry
               </button>
@@ -503,7 +503,7 @@ export function SearchPage() {
 
           <label className="grid min-h-[3.35rem] grid-cols-[minmax(0,1fr)_minmax(0,0.92fr)] items-center gap-3">
             <span className="flex min-w-0 items-center gap-3 text-[13px] text-ink">
-              <Navigation className="size-[18px] shrink-0 text-[#5f5b5c]" strokeWidth={1.7} />
+              <Navigation className="size-[18px] shrink-0 text-gold-dark" strokeWidth={1.7} />
               <span className="truncate">Working location</span>
             </span>
             <input
@@ -511,7 +511,7 @@ export function SearchPage() {
               value={filters.workingLocation}
               onChange={(event) => update('workingLocation', event.target.value)}
               placeholder="e.g. Pune, Mumbai"
-              className="h-10 w-full rounded-xl border border-[#eee9e7] bg-white px-3 text-[13px] text-ink outline-none focus:border-berry/50"
+              className="h-10 w-full rounded-xl border border-line-strong bg-white px-3 text-[13px] text-ink outline-none focus:border-maroon focus:ring-2 focus:ring-gold/25"
             />
           </label>
 
@@ -525,7 +525,7 @@ export function SearchPage() {
               aria-labelledby="photo-only-label"
               type="button"
               onClick={() => update('photoOnly', !filters.photoOnly)}
-              className={`relative h-7 w-12 shrink-0 rounded-full transition-colors ${filters.photoOnly ? 'bg-berry' : 'bg-gray-300'}`}
+              className={`relative h-7 w-12 shrink-0 rounded-full transition-colors ${filters.photoOnly ? 'bg-maroon' : 'bg-gray-300'}`}
             >
               <span
                 className={`absolute top-1 size-5 rounded-full bg-white shadow-sm transition-transform ${filters.photoOnly ? 'translate-x-[1.55rem]' : 'translate-x-1'}`}
@@ -572,7 +572,7 @@ export function SearchPage() {
                       type="button"
                       disabled={pendingMore}
                       onClick={() => void loadMore()}
-                      className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-berry hover:bg-rose disabled:opacity-55"
+                      className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-maroon hover:bg-blush disabled:opacity-55"
                     >
                       {pendingMore ? <Spinner className="size-3.5" label="Loading more" /> : null}
                       {pendingMore ? 'Loading…' : moreError ? 'Retry' : 'Load more'}
@@ -595,12 +595,12 @@ export function SearchPage() {
           type="button"
           disabled={searching || !memberId || rangeError !== null}
           onClick={() => void runSearch()}
-          className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-berry to-magenta text-sm font-semibold text-white shadow-brand transition hover:from-berry-dark hover:to-berry disabled:opacity-55"
+          className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-maroon text-sm font-semibold text-white shadow-brand transition hover:bg-maroon-dark disabled:opacity-55"
         >
           {searching ? <Spinner className="size-4" label="Searching" /> : <Search className="size-4" />}
           {searching ? 'Searching…' : 'Search'}
         </button>
-        <button type="button" onClick={resetFilters} className="h-8 w-full text-sm font-medium text-berry">
+        <button type="button" onClick={resetFilters} className="h-8 w-full text-sm font-medium text-maroon">
           Reset
         </button>
       </footer>

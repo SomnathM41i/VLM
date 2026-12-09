@@ -36,9 +36,9 @@ export function ProfileSectionList({ links }: ProfileSectionListProps) {
           <li key={link.to}>
             <Link
               to={link.to}
-              className="flex items-center gap-3 px-[var(--card-padding)] py-3.5 transition hover:bg-rose/60"
+              className="flex items-center gap-3 px-[var(--card-padding)] py-3.5 transition hover:bg-blush/60"
             >
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-rose text-berry">
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
                 <link.icon className="size-4" aria-hidden="true" />
               </span>
               <span className="min-w-0 flex-1">

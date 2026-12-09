@@ -40,7 +40,7 @@ export function Avatar({ src, name, size = 'md', className }: AvatarProps) {
     <span
       className={cn(
         'inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full',
-        'bg-gradient-to-br from-magenta to-berry-dark font-semibold text-white',
+        'bg-gradient-to-br from-maroon to-maroon-deep font-semibold text-white',
         'ring-2 ring-white',
         sizes[size],
         className,

@@ -27,11 +27,11 @@ export function ProfileCard({ profile, className }: ProfileCardProps) {
   return (
     <article
       className={cn(
-        'group relative h-64 w-full overflow-hidden rounded-2xl bg-surface shadow-card ring-1 ring-line transition duration-150 active:scale-[0.98]',
+        'group relative h-64 w-full overflow-hidden rounded-2xl bg-surface shadow-card ring-1 ring-gold/30 transition duration-150 active:scale-[0.98]',
         className,
       )}
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-rose to-rose-dark">
+      <div className="absolute inset-0 bg-gradient-to-br from-ivory to-blush-dark">
         {profile.photoUrl ? (
           <img
             src={profile.photoUrl}
@@ -48,7 +48,7 @@ export function ProfileCard({ profile, className }: ProfileCardProps) {
       </div>
 
       {profile.isNew ? (
-        <span className="absolute top-2 left-2 rounded-full bg-gradient-to-r from-berry to-magenta px-2 py-0.5 text-2xs font-bold text-white shadow-sm">
+        <span className="absolute top-2 left-2 rounded-full bg-saffron-dark px-2 py-0.5 text-2xs font-bold text-white shadow-sm">
           New
         </span>
       ) : null}
@@ -63,8 +63,8 @@ export function ProfileCard({ profile, className }: ProfileCardProps) {
         className={cn(
           'absolute top-2 right-2 z-10 inline-flex size-9 items-center justify-center rounded-xl shadow-soft transition duration-200 active:scale-95',
           saved
-            ? 'bg-magenta text-white hover:bg-berry'
-            : 'bg-white/95 text-magenta hover:bg-rose',
+            ? 'bg-maroon text-gold-light hover:bg-maroon-dark'
+            : 'bg-white/95 text-maroon hover:bg-blush',
         )}
       >
         <Bookmark
@@ -74,7 +74,7 @@ export function ProfileCard({ profile, className }: ProfileCardProps) {
         />
       </button>
 
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-berry-deep/95 via-berry-deep/55 to-transparent p-3 pt-14">
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-maroon-deep/95 via-maroon-deep/55 to-transparent p-3 pt-14">
         <div className="flex items-center gap-1.5">
           <h3 className="truncate text-base font-semibold text-white drop-shadow-sm">
             {profile.name}
@@ -83,9 +83,9 @@ export function ProfileCard({ profile, className }: ProfileCardProps) {
             <span
               role="img"
               aria-label="Verified profile"
-              className="flex size-4 shrink-0 items-center justify-center rounded-full bg-magenta ring-2 ring-white"
+              className="flex size-4 shrink-0 items-center justify-center rounded-full bg-gold ring-2 ring-white"
             >
-              <Check className="size-2.5 text-white" strokeWidth={3.5} aria-hidden="true" />
+              <Check className="size-2.5 text-maroon-deep" strokeWidth={3.5} aria-hidden="true" />
             </span>
           ) : null}
         </div>

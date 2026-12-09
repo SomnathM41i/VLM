@@ -1,47 +1,56 @@
 /*
- * Vivaah Journey design tokens.
+ * Veershaiv Lingayat Matrimony design tokens.
  *
  * Every colour, font, radius and shadow in the app resolves to a value defined
- * here. The palette is sampled from the Vivaah Journey logo: a deep berry
- * ("Vivaah", the couple) paired with a vivid magenta ("Journey", the V and J
- * strokes), on a soft blush-white canvas.
+ * here. The palette is taken from the brand logo: a deep maroon wordmark, the
+ * royal-gold sun and ornaments, and the saffron flag, set on warm ivory.
+ *
+ * Usage rules:
+ *   maroon  — primary brand colour: headers, navigation, buttons, key actions.
+ *   gold    — borders, highlights, icons and fine decorative detail.
+ *   saffron — sparing accent for meaningful highlights and active states.
+ *   ivory   — page background; white is reserved for cards and surfaces.
  *
  * Tailwind v4 reads this block and generates the matching utilities
- * (bg-berry, text-magenta, rounded-card, shadow-card, font-display, ...).
+ * (bg-maroon, text-gold-dark, border-line, rounded-card, shadow-card, ...).
  */
 @theme {
-  --color-app-canvas: #fffbfd;
+  --color-app-canvas: #fff8e7;
 
   /* ── Brand palette ───────────────────────────────────────────── */
-  /* Primary: deep berry. Body text, primary actions, icons (AA on white). */
-  --color-berry: #a8084c;
-  --color-berry-dark: #87063d;
-  --color-berry-deep: #5c0429;
-  /* Accent: magenta from the monogram. Highlights, gradients, large type. */
-  --color-magenta: #e8186f;
-  --color-magenta-soft: #ff4d94;
-  /* Warm gold for the hero call to action and highlights on berry. */
-  --color-gold: #f3cf86;
-  --color-gold-light: #fbe8c2;
-  --color-gold-dark: #8a5a12;
-  /* Blush tints for chips, selected states and soft surfaces. */
-  --color-rose: #fdedf3;
-  --color-rose-dark: #f9dbe7;
-  --color-cream: #fffafc;
-  --color-cream-dark: #f8eef3;
-  --color-ink: #2a1d24;
-  --color-muted: #7a6c74;
+  /* Primary: deep maroon. Primary actions, headers, links (AA on white). */
+  --color-maroon: #8b0015;
+  --color-maroon-dark: #6e0011;
+  --color-maroon-deep: #4a1018;
+  /* Secondary: royal gold. Borders, ornaments, highlights on maroon. */
+  --color-gold: #d4a017;
+  --color-gold-light: #f6e3a6;
+  /* Gold dark enough for text and icons on white/ivory (AA). */
+  --color-gold-dark: #7a5800;
+  /* Accent: saffron from the flag. Use sparingly: active states, badges. */
+  --color-saffron: #f58220;
+  --color-saffron-dark: #b85500;
+  --color-saffron-soft: #fdebd9;
+  /* Warm maroon-tinted fills for chips, selected states and soft surfaces. */
+  --color-blush: #faeee6;
+  --color-blush-dark: #f3dccd;
+  /* Warm ivory canvas. */
+  --color-ivory: #fff8e7;
+  --color-ivory-dark: #f6ead0;
+  /* Text. */
+  --color-ink: #4a1018;
+  --color-muted: #806b5c;
 
   /* ── Semantic surfaces ───────────────────────────────────────── */
   --color-surface: #ffffff;
-  --color-line: #f6e4ec;
-  --color-line-strong: #ecd0dd;
+  --color-line: #f1e4c8;
+  --color-line-strong: #e2cb98;
 
   /* ── Status colours (toasts, badges, validation) ─────────────── */
-  --color-success: #23966b;
-  --color-success-soft: #e7f5ee;
-  --color-warning: #b7791f;
-  --color-warning-soft: #fdf3e0;
+  --color-success: #1f7a4d;
+  --color-success-soft: #e6f3eb;
+  --color-warning: #a8650a;
+  --color-warning-soft: #fdf1dc;
   --color-danger: #b3261e;
   --color-danger-soft: #fdecea;
   --color-info: #2a5b8f;
@@ -56,7 +65,7 @@
   --text-2xs: 0.6875rem;
   --text-2xs--line-height: 1rem;
 
-  /* ── Radii (reference: soft 12–18px corners) ─────────────────── */
+  /* ── Radii (soft 12–18px corners) ────────────────────────────── */
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 14px;
@@ -64,12 +73,14 @@
   --radius-sheet: 22px;
 
   /* ── Shadows (restrained, brand-tinted) ──────────────────────── */
-  --shadow-soft: 0 2px 8px rgba(92, 4, 41, 0.04);
-  --shadow-card: 0 8px 24px rgba(92, 4, 41, 0.06);
-  --shadow-lift: 0 16px 40px rgba(92, 4, 41, 0.1);
-  --shadow-brand: 0 8px 20px rgba(232, 24, 111, 0.28);
-  --shadow-nav: 0 -4px 20px rgba(92, 4, 41, 0.06);
-  --shadow-bar: 0 4px 16px -6px rgba(92, 4, 41, 0.12);
+  --shadow-soft: 0 2px 8px rgba(74, 16, 24, 0.05);
+  --shadow-card: 0 8px 24px rgba(74, 16, 24, 0.07);
+  --shadow-lift: 0 16px 40px rgba(74, 16, 24, 0.12);
+  --shadow-brand: 0 8px 20px rgba(139, 0, 21, 0.24);
+  --shadow-nav: 0 -4px 20px rgba(74, 16, 24, 0.12);
+  --shadow-bar: 0 4px 16px -6px rgba(74, 16, 24, 0.16);
+  /* Fine gold rim for premium cards and framed photos. */
+  --shadow-gold: 0 0 0 1px rgba(212, 160, 23, 0.35), 0 8px 24px rgba(74, 16, 24, 0.08);
 
   /* ── Motion ──────────────────────────────────────────────────── */
   --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);

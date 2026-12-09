@@ -34,7 +34,7 @@ export function DetailRow({ label, value, isMedia = false, className }: DetailRo
             href={mediaUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-medium text-berry underline-offset-2 hover:underline"
+            className="font-medium text-maroon underline-offset-2 hover:underline"
           >
             View
           </a>

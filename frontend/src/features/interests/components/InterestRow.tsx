@@ -47,7 +47,7 @@ export function InterestRow({ entry, actions, meta }: InterestRowProps) {
         ) : (
           <span
             aria-hidden="true"
-            className="flex h-32 w-24 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-magenta to-berry-dark text-2xl font-semibold text-white"
+            className="flex h-32 w-24 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-maroon to-maroon-deep text-2xl font-semibold text-white"
           >
             {entry.name.slice(0, 1)}
           </span>
@@ -61,7 +61,7 @@ export function InterestRow({ entry, actions, meta }: InterestRowProps) {
           </Link>
         </p>
         <p className="mt-1">
-          <span className="inline-block rounded-full bg-rose px-2.5 py-0.5 text-xs font-semibold text-berry">
+          <span className="inline-block rounded-full bg-blush px-2.5 py-0.5 text-xs font-semibold text-maroon">
             ID: {entry.id}
           </span>
         </p>
@@ -74,7 +74,7 @@ export function InterestRow({ entry, actions, meta }: InterestRowProps) {
             'Details not provided'}
         </p>
         {timeLabel ? (
-          <p className="mt-1 text-sm font-medium text-berry">{timeLabel}</p>
+          <p className="mt-1 text-sm font-medium text-maroon">{timeLabel}</p>
         ) : null}
         {actions}
       </div>

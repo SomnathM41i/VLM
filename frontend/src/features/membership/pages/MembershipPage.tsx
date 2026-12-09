@@ -27,9 +27,9 @@ function PlanCard({
 
   return (
     <Card flush className="flex h-full flex-col overflow-hidden">
-      <div className="flex items-start justify-between gap-3 border-b border-line bg-cream/70 px-4 py-3.5">
+      <div className="flex items-start justify-between gap-3 border-b border-line bg-ivory/70 px-4 py-3.5">
         <div className="min-w-0">
-          <p className="truncate text-base font-semibold text-berry">{title}</p>
+          <p className="truncate text-base font-semibold text-maroon">{title}</p>
           {meta ? <p className="mt-0.5 text-xs text-muted">{meta}</p> : null}
         </div>
         <p className="shrink-0 text-xl font-bold tracking-tight text-ink">
@@ -45,7 +45,7 @@ function PlanCard({
               className="flex items-start gap-2 text-sm leading-snug text-ink"
             >
               <Check
-                className="mt-0.5 size-4 shrink-0 text-berry"
+                className="mt-0.5 size-4 shrink-0 text-maroon"
                 strokeWidth={2.6}
                 aria-hidden="true"
               />
@@ -73,14 +73,14 @@ function PlanSkeleton() {
     <div className="animate-pulse rounded-card border border-line bg-surface p-4">
       <div className="flex items-start justify-between gap-3">
         <div className="space-y-2">
-          <div className="h-4 w-24 rounded bg-rose" />
-          <div className="h-3 w-32 rounded bg-rose/70" />
+          <div className="h-4 w-24 rounded bg-blush" />
+          <div className="h-3 w-32 rounded bg-blush/70" />
         </div>
-        <div className="h-6 w-20 rounded bg-rose" />
+        <div className="h-6 w-20 rounded bg-blush" />
       </div>
       <div className="mt-4 space-y-2">
         {Array.from({ length: 4 }, (_, index) => (
-          <div key={index} className="h-3 rounded bg-rose/50" />
+          <div key={index} className="h-3 rounded bg-blush/50" />
         ))}
       </div>
     </div>
@@ -132,13 +132,13 @@ export function MembershipPage() {
       <ScreenHeader title="Membership plans" />
 
       <main className="min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-4 py-4">
-        <section className="relative overflow-hidden rounded-card bg-gradient-to-br from-berry-deep via-berry to-magenta px-5 py-5 text-white shadow-brand">
+        <section className="relative overflow-hidden rounded-card border border-gold/40 bg-gradient-to-br from-maroon-deep via-maroon-dark to-maroon px-5 py-5 text-white shadow-brand">
           <span className="pointer-events-none absolute -top-8 -right-8 size-28 rounded-full bg-white/10" />
           <span className="pointer-events-none absolute -bottom-12 -left-6 size-32 rounded-full bg-white/5" />
-          <span className="relative flex size-10 items-center justify-center rounded-full bg-white/15">
-            <Crown className="size-5 text-[#f4cf7a]" aria-hidden="true" />
+          <span className="relative flex size-10 items-center justify-center rounded-full bg-white/10 ring-1 ring-gold/50">
+            <Crown className="size-5 text-gold" aria-hidden="true" />
           </span>
-          <h2 className="relative mt-3 text-lg font-semibold">Choose your plan</h2>
+          <h2 className="relative mt-3 font-display text-xl font-bold">Choose your plan</h2>
           <p className="relative mt-1 max-w-xs text-sm leading-relaxed text-white/80">
             Unlock verified contacts and complete profile access.
           </p>

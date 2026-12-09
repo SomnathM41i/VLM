@@ -39,7 +39,7 @@ export function ProfileMembershipPage() {
       {hasPlan ? (
         <>
           <Card className="flex items-center gap-3">
-            <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-rose text-berry">
+            <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
               <Crown className="size-6" aria-hidden="true" />
             </span>
             <div className="min-w-0">

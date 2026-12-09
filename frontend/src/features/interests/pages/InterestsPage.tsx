@@ -266,11 +266,11 @@ export function InterestsPage() {
               key={key}
               type="button"
               onClick={() => changeTab(key)}
-              className={`relative font-semibold ${tab === key ? 'text-berry' : 'text-muted'}`}
+              className={`relative font-semibold ${tab === key ? 'text-maroon' : 'text-muted'}`}
             >
               {label}
               {tab === key ? (
-                <span className="absolute inset-x-8 bottom-0 h-0.5 rounded-full bg-berry" />
+                <span className="absolute inset-x-8 bottom-0 h-0.5 rounded-full bg-maroon" />
               ) : null}
             </button>
           ))}
@@ -309,7 +309,7 @@ export function InterestsPage() {
                             type="button"
                             disabled={state.busyIds.includes(entry.id)}
                             onClick={() => void respond(entry, 'accept')}
-                            className="h-10 min-w-[5rem] rounded-full bg-[#1e7a45] px-5 text-sm font-semibold text-white transition active:opacity-70 disabled:opacity-55"
+                            className="h-10 min-w-[5rem] rounded-full bg-success px-5 text-sm font-semibold text-white transition active:opacity-70 disabled:opacity-55"
                           >
                             Accept
                           </button>
@@ -317,7 +317,7 @@ export function InterestsPage() {
                             type="button"
                             disabled={state.busyIds.includes(entry.id)}
                             onClick={() => void respond(entry, 'decline')}
-                            className="h-10 min-w-[5rem] rounded-full border border-[#b82b3e] px-5 text-sm font-semibold text-[#a91931] transition active:opacity-70 disabled:opacity-55"
+                            className="h-10 min-w-[5rem] rounded-full border border-danger/70 px-5 text-sm font-semibold text-danger transition active:opacity-70 disabled:opacity-55"
                           >
                             Decline
                           </button>
@@ -339,7 +339,7 @@ export function InterestsPage() {
                     type="button"
                     disabled={state.pendingMore}
                     onClick={loadMore}
-                    className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-berry hover:bg-rose disabled:opacity-55"
+                    className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-maroon hover:bg-blush disabled:opacity-55"
                   >
                     {state.pendingMore ? (
                       <Spinner className="size-3.5" label="Loading more" />

@@ -29,7 +29,7 @@ function TabLink({ label, to, icon: Icon }: NavItem) {
         className={({ isActive }) =>
           cn(
             'flex h-[var(--app-bottom-nav-height)] flex-col items-center justify-center gap-1 transition active:opacity-60',
-            isActive ? 'text-white' : 'text-white/65 hover:text-white',
+            isActive ? 'text-gold-light' : 'text-white/70 hover:text-white',
           )
         }
       >
@@ -39,13 +39,13 @@ function TabLink({ label, to, icon: Icon }: NavItem) {
               className="size-5"
               strokeWidth={isActive ? 2.3 : 1.8}
               fill={isActive ? 'currentColor' : 'none'}
-              fillOpacity={isActive ? 0.2 : 0}
+              fillOpacity={isActive ? 0.18 : 0}
               aria-hidden="true"
             />
             <span className={cn('text-2xs', isActive ? 'font-bold' : 'font-medium')}>{label}</span>
             <span
               aria-hidden="true"
-              className={cn('h-0.5 w-4 rounded-full bg-gold transition', isActive ? 'opacity-100' : 'opacity-0')}
+              className={cn('h-0.5 w-5 rounded-full bg-saffron transition', isActive ? 'opacity-100' : 'opacity-0')}
             />
           </>
         )}
@@ -55,7 +55,8 @@ function TabLink({ label, to, icon: Icon }: NavItem) {
 }
 
 /**
- * Persistent mobile tab bar: a berry bar with a raised centre Search button.
+ * Persistent mobile tab bar: a maroon bar with a gold top rule and a raised
+ * centre Search button.
  *
  * Hidden from the `md` breakpoint, where the header carries navigation instead.
  */
@@ -63,7 +64,7 @@ export function BottomNavigation() {
   return (
     <nav
       aria-label="Primary"
-      className="fixed inset-x-0 bottom-0 z-40 rounded-t-3xl bg-gradient-to-r from-berry-deep via-berry to-berry-dark pb-safe shadow-nav md:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 rounded-t-3xl border-t-2 border-gold/60 bg-maroon pb-safe shadow-nav md:hidden"
     >
       <ul className="mx-auto flex max-w-lg items-stretch px-1">
         {leftItems.map((item) => (
@@ -80,10 +81,10 @@ export function BottomNavigation() {
               <>
                 <span
                   className={cn(
-                    '-mt-6 flex size-14 items-center justify-center rounded-full border-4 border-cream shadow-brand',
+                    '-mt-6 flex size-14 items-center justify-center rounded-full border-4 border-ivory shadow-brand ring-1 ring-gold/60',
                     isActive
-                      ? 'bg-gradient-to-br from-gold-light to-gold text-berry-deep'
-                      : 'bg-gradient-to-br from-magenta to-berry text-white',
+                      ? 'bg-gold text-maroon-deep'
+                      : 'bg-maroon-dark text-gold-light',
                   )}
                 >
                   <Search className="size-6" strokeWidth={2.2} aria-hidden="true" />

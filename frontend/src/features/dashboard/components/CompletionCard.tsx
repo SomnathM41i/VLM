@@ -29,8 +29,8 @@ export function CompletionCard({ summary }: CompletionCardProps) {
   return (
     <Card>
       <div className="flex items-baseline justify-between gap-3">
-        <h2 className="text-base text-berry">Complete your profile</h2>
-        <span className="text-sm font-bold text-berry">{summary.completion}%</span>
+        <h2 className="text-base text-maroon">Complete your profile</h2>
+        <span className="text-sm font-bold text-maroon">{summary.completion}%</span>
       </div>
 
       <ProgressBar
@@ -43,7 +43,7 @@ export function CompletionCard({ summary }: CompletionCardProps) {
         {summary.missingFields.map((field) => (
           <li key={field} className="flex items-center gap-2 text-xs text-muted">
             <CircleDot
-              className="size-3.5 shrink-0 text-berry/70"
+              className="size-3.5 shrink-0 text-maroon/70"
               aria-hidden="true"
             />
             {field}

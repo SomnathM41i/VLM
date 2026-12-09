@@ -5,8 +5,8 @@ import { cn } from '@/lib/cn'
 type Tone = 'neutral' | 'brand' | 'success' | 'warning' | 'danger' | 'info'
 
 const tones: Record<Tone, string> = {
-  neutral: 'bg-cream-dark text-muted',
-  brand: 'bg-rose text-berry',
+  neutral: 'bg-ivory-dark text-muted',
+  brand: 'bg-blush text-maroon ring-1 ring-gold/30',
   success: 'bg-success-soft text-success',
   warning: 'bg-warning-soft text-warning',
   danger: 'bg-danger-soft text-danger',

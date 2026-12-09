@@ -219,7 +219,7 @@ export function NriStepPage() {
     <form className="flex flex-1 flex-col pb-2" onSubmit={handleSubmit} noValidate>
       <div className="space-y-5">
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Overseas details</h2>
+          <h2 className="text-base font-semibold text-maroon">Overseas details</h2>
           <p className="text-sm text-muted">
             NRI details cannot be loaded from the server. Re-enter every detail
             you want to keep; blank optional fields are not submitted.
@@ -262,7 +262,7 @@ export function NriStepPage() {
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Visa and residency</h2>
+          <h2 className="text-base font-semibold text-maroon">Visa and residency</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <SelectField
               label="Residency status"
@@ -317,7 +317,7 @@ export function NriStepPage() {
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Preference</h2>
+          <h2 className="text-base font-semibold text-maroon">Preference</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <SelectField
               label="Willing to relocate"

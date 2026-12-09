@@ -34,7 +34,7 @@ function Shell({ icon, title, children }: { icon: ReactNode; title: string; chil
   return (
     <Card>
       <div className="flex items-start gap-3">
-        <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-rose text-berry">
+        <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
           {icon}
         </span>
         <div className="min-w-0 flex-1">

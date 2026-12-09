@@ -17,20 +17,20 @@ export function RegisterPage() {
         <Link
           to={routes.welcome}
           aria-label="Back"
-          className="-ml-2 flex size-9 items-center justify-center rounded-full text-berry transition hover:bg-rose"
+          className="-ml-2 flex size-9 items-center justify-center rounded-full text-maroon transition hover:bg-blush"
         >
           <ChevronLeft className="size-5" aria-hidden="true" />
         </Link>
       </header>
 
       <div className="flex flex-1 flex-col justify-center py-6">
-        <h1 className="text-2xl text-berry">Register</h1>
+        <h1 className="font-display text-2xl font-bold text-maroon">Register</h1>
         <p className="mt-1.5 text-sm text-muted">
           Fill in your basic details and create your profile.
         </p>
 
         <Card className="mt-6 flex items-start gap-3">
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-rose text-berry">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
             <UserPlus className="size-5" aria-hidden="true" />
           </span>
           <div>

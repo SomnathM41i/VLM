@@ -53,16 +53,16 @@ export function LoginPage() {
         <Link
           to={routes.welcome}
           aria-label="Back"
-          className="-ml-2 flex size-9 items-center justify-center rounded-full bg-white/80 text-berry shadow-sm backdrop-blur-sm transition hover:bg-white"
+          className="-ml-2 flex size-9 items-center justify-center rounded-full border border-gold/40 bg-white/85 text-maroon shadow-sm backdrop-blur-sm transition hover:bg-white"
         >
           <ChevronLeft className="size-5" aria-hidden="true" />
         </Link>
       </header>
 
       <div className="relative flex flex-1 flex-col justify-end pt-6 pb-8">
-        <div className="rounded-3xl border border-white/60 bg-white/85 p-6 shadow-card backdrop-blur-md">
+        <div className="rounded-3xl border border-gold/40 bg-white/92 p-6 shadow-lift backdrop-blur-md">
           <BrandMark size={44} className="mb-3" />
-          <h1 className="text-2xl text-berry">Welcome back</h1>
+          <h1 className="font-display text-2xl font-bold text-maroon">Welcome back</h1>
           <p className="mt-1.5 text-sm text-muted">
             Log in to your account and find suitable matches.
           </p>
@@ -92,7 +92,7 @@ export function LoginPage() {
             />
 
             <div className="-mt-1 text-right">
-              <Link to={routes.forgotPassword} className="text-xs font-semibold text-berry">
+              <Link to={routes.forgotPassword} className="text-xs font-semibold text-maroon">
                 Forgot password?
               </Link>
             </div>
@@ -110,7 +110,7 @@ export function LoginPage() {
 
           <p className="mt-6 text-center text-xs text-muted">
             No account yet?{' '}
-            <Link to={routes.register} className="font-semibold text-berry">
+            <Link to={routes.register} className="font-semibold text-maroon">
               Register
             </Link>
           </p>

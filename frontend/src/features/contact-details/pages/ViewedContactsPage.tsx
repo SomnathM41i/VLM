@@ -128,7 +128,7 @@ export function ViewedContactsPage() {
           action={
             <Link
               to={routes.home}
-              className="text-xs font-semibold text-berry hover:text-berry-dark"
+              className="text-xs font-semibold text-maroon hover:text-maroon-dark"
             >
               Browse matches
             </Link>
@@ -152,7 +152,7 @@ export function ViewedContactsPage() {
                   {profile.mobile ? (
                     <a
                       href={`tel:${profile.mobile}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-berry"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-maroon"
                     >
                       <Phone className="size-3.5" aria-hidden="true" />
                       {profile.mobile}
@@ -175,7 +175,7 @@ export function ViewedContactsPage() {
               type="button"
               disabled={pendingMore}
               onClick={loadMore}
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-berry hover:bg-rose disabled:opacity-55"
+              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-maroon hover:bg-blush disabled:opacity-55"
             >
               {pendingMore ? <Spinner className="size-3.5" label="Loading more" /> : null}
               {pendingMore ? 'Loading…' : moreError ? 'Retry' : 'Load more'}

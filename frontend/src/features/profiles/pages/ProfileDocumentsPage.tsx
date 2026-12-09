@@ -66,7 +66,7 @@ export function ProfileDocumentsPage() {
     <SectionState title="My documents" status={status} error={error} reload={reload} skeletonRows={4} alwaysShowChildren>
       <div className="space-y-4">
         <Card className="space-y-3">
-          <h2 className="text-sm font-semibold text-berry">Upload a document</h2>
+          <h2 className="text-sm font-semibold text-maroon">Upload a document</h2>
           <SelectField
             label="Document type"
             value={documentType}
@@ -79,7 +79,7 @@ export function ProfileDocumentsPage() {
             aria-label="Choose document"
             accept="application/pdf,image/*"
             onChange={(event) => setFile(event.target.files?.[0] ?? null)}
-            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-rose file:px-3 file:py-2 file:text-xs file:font-semibold file:text-berry"
+            className="block w-full text-sm text-ink file:mr-3 file:rounded-full file:border-0 file:bg-blush file:px-3 file:py-2 file:text-xs file:font-semibold file:text-maroon"
           />
           {file ? <p className="text-xs text-muted">Selected: {file.name}</p> : null}
           <Button
@@ -103,7 +103,7 @@ export function ProfileDocumentsPage() {
                   className="block"
                 >
                   <Card className="flex items-center gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-rose text-berry">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-blush text-maroon ring-1 ring-gold/40">
                       <FileText className="size-5" aria-hidden="true" />
                     </span>
                     <span className="min-w-0 flex-1">

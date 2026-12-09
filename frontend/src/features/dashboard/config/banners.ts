@@ -27,7 +27,7 @@ export interface PromoBanner {
   ctaLabel: string
   to: string
   icon: LucideIcon
-  tone: 'brand' | 'rose'
+  tone: 'brand' | 'blush'
 }
 
 export const promoBanners: PromoBanner[] = [
@@ -47,7 +47,7 @@ export const promoBanners: PromoBanner[] = [
     ctaLabel: 'जाणून घ्या',
     to: routes.membership,
     icon: BadgeCheck,
-    tone: 'rose',
+    tone: 'blush',
   },
   {
     id: 'success-stories',
@@ -56,7 +56,7 @@ export const promoBanners: PromoBanner[] = [
     ctaLabel: 'वाचा',
     to: routes.successStories,
     icon: Heart,
-    tone: 'rose',
+    tone: 'blush',
   },
   {
     id: 'support',

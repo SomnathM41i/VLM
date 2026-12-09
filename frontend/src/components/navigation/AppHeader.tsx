@@ -2,9 +2,8 @@ import { Bell, Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 
-import { BrandMark } from '@/components/brand/Brand'
+import { BrandMark, BrandWordmark } from '@/components/brand/Brand'
 import { IconLink } from '@/components/ui/IconButton'
-import { business } from '@/config/business'
 import { routes, legalRoutes } from '@/config/routes'
 import { cn } from '@/lib/cn'
 
@@ -28,7 +27,7 @@ export function AppHeader() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-30 bg-berry-dark pt-safe text-white transition-shadow duration-200',
+        'sticky top-0 z-30 border-b border-gold/40 bg-maroon pt-safe text-white transition-shadow duration-200',
         scrolled ? 'shadow-bar' : 'shadow-none',
       )}
     >
@@ -43,19 +42,13 @@ export function AppHeader() {
         </button>
         <Link
           to={routes.home}
-          className="absolute left-1/2 flex min-w-0 -translate-x-1/2 items-center gap-2 transition-transform active:scale-95 md:static md:translate-x-0"
+          aria-label="Home"
+          className="absolute left-1/2 flex max-w-[calc(100%-6.5rem)] min-w-0 -translate-x-1/2 items-center gap-2 transition-transform active:scale-95 md:static md:max-w-none md:translate-x-0"
         >
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white shadow-soft">
-            <BrandMark size={26} />
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-ivory shadow-soft ring-2 ring-gold/70">
+            <BrandMark variant="sun" size={26} />
           </span>
-          <span className="flex min-w-0 flex-col leading-tight">
-            <span className="truncate font-display text-[17px] font-bold tracking-tight text-white">
-              {business.name}
-            </span>
-            <span lang="mr" className="truncate text-2xs text-white/75">
-              {business.subBrand}
-            </span>
-          </span>
+          <BrandWordmark onDark className="text-[16px]" />
         </Link>
         <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
           {desktopNavItems.map(({ label, to, end }) => (
@@ -67,8 +60,8 @@ export function AppHeader() {
                 cn(
                   'rounded-full px-3 py-1.5 text-xs font-semibold transition',
                   isActive
-                    ? 'bg-white text-berry'
-                    : 'text-white/80 hover:bg-white/10 hover:text-white',
+                    ? 'bg-gold text-maroon-deep'
+                    : 'text-white/80 hover:bg-white/10 hover:text-gold-light',
                 )
               }
             >
@@ -90,7 +83,7 @@ export function AppHeader() {
         {menuOpen ? (
           <nav
             aria-label="Mobile menu"
-            className="absolute top-full left-2 z-50 mt-2 flex w-60 flex-col rounded-2xl border border-line bg-white p-2 shadow-lift md:hidden"
+            className="absolute top-full left-2 z-50 mt-2 flex max-h-[calc(100dvh-6rem)] w-64 flex-col overflow-y-auto rounded-2xl border border-gold/40 bg-white p-2 shadow-lift md:hidden"
           >
             {[
               ...desktopNavItems,
@@ -107,7 +100,7 @@ export function AppHeader() {
                 key={to}
                 to={to}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-xl px-3 py-2.5 text-sm font-medium text-ink hover:bg-rose"
+                className="rounded-xl px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-ivory hover:text-maroon"
               >
                 {label}
               </Link>

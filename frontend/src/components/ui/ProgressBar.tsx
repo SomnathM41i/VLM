@@ -8,9 +8,9 @@ interface ProgressBarProps {
 }
 
 const tones = {
-  brand: 'bg-gradient-to-r from-berry to-magenta',
+  brand: 'bg-gradient-to-r from-maroon to-gold',
   success: 'bg-success',
-  onDark: 'bg-white',
+  onDark: 'bg-gold',
 } as const
 
 export function ProgressBar({
@@ -28,7 +28,7 @@ export function ProgressBar({
       aria-valuemin={0}
       aria-valuemax={100}
       aria-label={label}
-      className={cn('h-2 w-full overflow-hidden rounded-full bg-rose', className)}
+      className={cn('h-2 w-full overflow-hidden rounded-full bg-ivory-dark', className)}
     >
       <div
         className={cn(

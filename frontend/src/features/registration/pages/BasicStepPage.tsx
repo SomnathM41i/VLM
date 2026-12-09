@@ -591,7 +591,7 @@ export function BasicStepPage({ profileEdit = false, onSaved }: BasicStepPagePro
       ) : null}
       <div className="space-y-4">
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Account details</h2>
+          <h2 className="text-base font-semibold text-maroon">Account details</h2>
           <p className="text-sm text-muted">
             Correct the details saved when your account was created. Child
             acceptance is kept as saved and is not changed on this step.
@@ -651,7 +651,7 @@ export function BasicStepPage({ profileEdit = false, onSaved }: BasicStepPagePro
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">
+          <h2 className="text-base font-semibold text-maroon">
             Religion and community
           </h2>
           <div className="grid gap-3 sm:grid-cols-2">
@@ -681,7 +681,7 @@ export function BasicStepPage({ profileEdit = false, onSaved }: BasicStepPagePro
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Contact</h2>
+          <h2 className="text-base font-semibold text-maroon">Contact</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <TextField
               label="Email"
@@ -720,7 +720,7 @@ export function BasicStepPage({ profileEdit = false, onSaved }: BasicStepPagePro
         </Card>
 
         <Card className="registration-section-card space-y-4">
-          <h2 className="text-base font-semibold text-berry">Physical details</h2>
+          <h2 className="text-base font-semibold text-maroon">Physical details</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <SelectField label="Height" value={form.Height} onChange={(e) => update('Height', e.target.value)} options={HEIGHT_OPTIONS} placeholder="Select height code" error={errors.Height} required />
             <SelectField label="Weight" value={form.Weight} onChange={(e) => update('Weight', e.target.value)} options={WEIGHT_OPTIONS} placeholder="Select weight" error={errors.Weight} required />

@@ -20,7 +20,7 @@ export function TextareaField({
 
   return (
     <div className={cn('flex min-w-0 flex-col gap-1.5', className)}>
-      <label htmlFor={fieldId} className="text-xs font-semibold text-berry">
+      <label htmlFor={fieldId} className="text-xs font-semibold text-maroon">
         {label}
       </label>
       <textarea
@@ -28,8 +28,8 @@ export function TextareaField({
         aria-invalid={error ? true : undefined}
         aria-describedby={error ? `${fieldId}-error` : undefined}
         className={cn(
-          'min-h-24 min-w-0 w-full rounded-lg border bg-surface px-3 py-2 text-sm text-ink shadow-soft transition-colors outline-none hover:border-berry/30',
-          'focus:border-berry focus:ring-2 focus:ring-berry/15',
+          'min-h-24 min-w-0 w-full rounded-lg border bg-surface px-3 py-2 text-sm text-ink shadow-soft transition-colors outline-none hover:border-gold',
+          'focus:border-maroon focus:ring-2 focus:ring-gold/25',
           error ? 'border-danger/50' : 'border-line-strong',
         )}
         {...rest}

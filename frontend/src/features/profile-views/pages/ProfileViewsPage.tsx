@@ -209,7 +209,7 @@ export function ProfileViewsPage() {
           action={
             <Link
               to={routes.home}
-              className="text-xs font-semibold text-berry hover:text-berry-dark"
+              className="text-xs font-semibold text-maroon hover:text-maroon-dark"
             >
               Browse matches
             </Link>
@@ -245,7 +245,7 @@ export function ProfileViewsPage() {
               type="button"
               disabled={current.pendingMore}
               onClick={loadMore}
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-berry hover:bg-rose disabled:opacity-55"
+              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-2.5 text-sm font-semibold text-maroon hover:bg-blush disabled:opacity-55"
             >
               {current.pendingMore ? (
                 <Spinner className="size-3.5" label="Loading more" />
@@ -271,11 +271,11 @@ export function ProfileViewsPage() {
             key={key}
             type="button"
             onClick={() => changeTab(key)}
-            className={`relative font-semibold ${tab === key ? 'text-berry' : 'text-muted'}`}
+            className={`relative font-semibold ${tab === key ? 'text-maroon' : 'text-muted'}`}
           >
             {label}
             {tab === key ? (
-              <span className="absolute inset-x-8 bottom-0 h-0.5 rounded-full bg-berry" />
+              <span className="absolute inset-x-8 bottom-0 h-0.5 rounded-full bg-maroon" />
             ) : null}
           </button>
         ))}

@@ -73,7 +73,7 @@ export function ProfileHero({
             {facts.length ? (
               <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink">
                 {facts.map((fact) => (
-                  <span key={fact} className="rounded-full bg-cream-dark px-2 py-0.5">
+                  <span key={fact} className="rounded-full bg-ivory-dark px-2 py-0.5">
                     {fact}
                   </span>
                 ))}

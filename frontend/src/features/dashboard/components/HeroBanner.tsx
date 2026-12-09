@@ -52,7 +52,7 @@ function Mandala({ className }: { className?: string }) {
 }
 
 /**
- * Dashboard hero: a berry banner with the brand call to action on the left
+ * Dashboard hero: a maroon banner with the brand call to action on the left
  * and the wedding photos crossfading inside an arch on the right.
  */
 export function HeroBanner({ name }: HeroBannerProps) {
@@ -68,20 +68,20 @@ export function HeroBanner({ name }: HeroBannerProps) {
   return (
     <section
       aria-label="Welcome"
-      className="relative overflow-hidden rounded-b-[2rem] bg-gradient-to-b from-berry-dark via-berry to-berry-deep px-5 pt-6 pb-14 text-white"
+      className="relative overflow-hidden rounded-b-[2rem] border-b-2 border-gold/50 bg-gradient-to-b from-maroon via-maroon to-maroon-dark px-5 pt-6 pb-14 text-white"
     >
       <Mandala className="pointer-events-none absolute -top-10 -left-14 size-56 text-gold/25" />
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute -right-16 -bottom-20 size-64 rounded-full bg-magenta/30 blur-3xl"
+        className="pointer-events-none absolute -right-16 -bottom-20 size-64 rounded-full bg-gold/20 blur-3xl"
       />
 
       <div className="relative flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <p className="text-xs font-medium text-white/75">Welcome, {name}</p>
           <h1 className="mt-1 font-display text-[1.65rem] leading-[1.15] font-bold">
-            Start Your
-            <span className="block text-gold italic">Vivaah Journey</span>
+            Find Your
+            <span className="block text-gold italic">Life Partner</span>
           </h1>
 
           <div aria-hidden="true" className="mt-2.5 flex items-center gap-1.5 text-gold/80">
@@ -91,12 +91,12 @@ export function HeroBanner({ name }: HeroBannerProps) {
           </div>
 
           <p className="mt-2.5 max-w-[11rem] text-xs leading-relaxed text-white/85">
-            Meet verified and compatible matrimonial profiles.
+            Meet verified and compatible Veershaiv Lingayat profiles.
           </p>
 
           <Link
             to={routes.matches}
-            className="mt-4 inline-flex h-10 items-center gap-1.5 rounded-full bg-gradient-to-r from-gold-light to-gold px-5 text-sm font-semibold text-berry-deep shadow-[0_6px_18px_rgba(0,0,0,0.2)] transition active:scale-95"
+            className="mt-4 inline-flex h-10 items-center gap-1.5 rounded-full bg-gold px-5 text-sm font-semibold text-maroon-deep shadow-lift transition hover:bg-gold-light active:scale-95"
           >
             Find Matches
             <ArrowRight className="size-4" aria-hidden="true" />
@@ -107,7 +107,7 @@ export function HeroBanner({ name }: HeroBannerProps) {
         <div
           aria-roledescription="carousel"
           aria-label="Wedding inspiration"
-          className="relative h-52 w-[42%] max-w-44 shrink-0 overflow-hidden rounded-t-full border-[3px] border-gold/70 bg-berry-deep shadow-lift"
+          className="relative h-52 w-[42%] max-w-44 shrink-0 overflow-hidden rounded-t-full border-[3px] border-gold/70 bg-maroon-deep shadow-lift"
         >
           {slides.map((slide, index) => (
             <img

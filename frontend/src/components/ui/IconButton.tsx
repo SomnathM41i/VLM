@@ -13,9 +13,9 @@ const sizes: Record<Size, string> = {
 }
 
 const variants: Record<Variant, string> = {
-  solid: 'bg-berry text-white hover:bg-berry-dark',
-  soft: 'bg-rose text-berry hover:bg-rose-dark',
-  plain: 'text-berry hover:bg-rose',
+  solid: 'bg-maroon text-white hover:bg-maroon-dark',
+  soft: 'bg-blush text-maroon hover:bg-blush-dark',
+  plain: 'text-maroon hover:bg-blush',
 }
 
 function iconButtonStyles(size: Size, variant: Variant, className?: string): string {
