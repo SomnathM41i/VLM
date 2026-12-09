@@ -2,6 +2,7 @@
 # Everything else stays local and is never pushed.
 /*
 !/.gitignore
+!/README.md
 !/frontend/
 /frontend/*
 !/frontend/dist/
