@@ -1,8 +1,8 @@
 # =============================================================================
-# Vivaah Journey PWA - Apache configuration
-# Production: https://vj.digitalji.in/app/ — upload the contents of dist/ to the
-# `app` folder inside the vj.digitalji.in document root (public_html/app/).
-# The APIs live alongside it at /VJ/apis and are not touched by these rules.
+# Veershaiv Lingayat Matrimony PWA - Apache configuration
+# Production: https://vlm.digitalji.in/ — upload the contents of dist/ to the
+# document root of vlm.digitalji.in (e.g. public_html/).
+# The APIs stay on https://vj.digitalji.in/VJ/apis and are not served from here.
 # Vite copies this file (public/.htaccess) into the build output verbatim.
 # =============================================================================
 
@@ -30,7 +30,7 @@ Options -Indexes -MultiViews
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteBase /app/
+  RewriteBase /
 
   # Always serve over HTTPS: the service worker, install prompt and web push
   # only work on a secure origin.
@@ -48,7 +48,7 @@ Options -Indexes -MultiViews
   RewriteRule ^ - [L]
 
   # Everything else is a client-side route: serve the app shell.
-  RewriteRule . /app/index.html [L]
+  RewriteRule . /index.html [L]
 </IfModule>
 
 # Caching: hashed assets forever; the shell and service worker always revalidate.

@@ -4,7 +4,7 @@
  * { title, body, url, type } (webpush-backend/webpush/webpush_functions.php).
  */
 
-// The app lives under the service worker's scope (https://vj.digitalji.in/app/),
+// The app lives under the service worker's scope (https://vlm.digitalji.in/),
 // so icons and notification targets resolve against it, not the site root.
 const SCOPE = self.registration.scope
 const FALLBACK_URL = '/notifications'

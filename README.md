@@ -2,21 +2,21 @@
 
 A premium, mobile-first Progressive Web App for **Veershaiv Lingayat Matrimony** (वधू वर सूचक केंद्र). Built with **React + TypeScript + Vite** on the frontend and **Laravel 12** on the backend.
 
-The app is served from `https://vj.digitalji.in/app/` and talks to the PHP APIs at `https://vj.digitalji.in/VJ/apis` (source in `vj-apis/`). Brand colours and logo artwork live in `frontend/src/styles/tokens.css` and `frontend/src/components/brand/Brand.tsx`.
+The app is served from `https://vlm.digitalji.in/` and talks to the PHP APIs at `https://vj.digitalji.in/VJ/apis` (source in `vj-apis/`). Brand colours and logo artwork live in `frontend/src/styles/tokens.css` and `frontend/src/components/brand/Brand.tsx`.
 
-- Live app: https://vj.digitalji.in/app/
+- Live app: https://vlm.digitalji.in/
 - APIs: https://vj.digitalji.in/VJ/apis
 - Media (photos, documents): https://vj.digitalji.in/VJ
 - Tagline: "योग्य नात्यांची विश्वासार्ह सुरुवात"
 
 > **This GitHub repository contains only the production build** (`frontend/dist`),
-> ready to deploy to `https://vj.digitalji.in/app/`. The source code, backend and
+> ready to deploy to `https://vlm.digitalji.in/`. The source code, backend and
 > docs described below are kept in the private working copy.
 
 ### Deploying the build
 
-Upload the contents of `frontend/dist/` to the web root that serves `/app/`
-(the included `.htaccess` handles client-side routes). The service worker picks
+Upload the contents of `frontend/dist/` to the document root of
+`vlm.digitalji.in` (the included `.htaccess` handles client-side routes). The service worker picks
 up the new version and installed apps show an update prompt.
 
 ## Repository layout
