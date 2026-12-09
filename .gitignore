@@ -1,0 +1,26 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Local scratch
+/tmp/
+
+# Local agent/dev notes (not published)
+AGENTS.md
+docs/
+
+# Server secrets: Web Push private key (changing it disconnects every device)
+**/webpush/vapid_keys.php
+vj-apis/webpush.zip

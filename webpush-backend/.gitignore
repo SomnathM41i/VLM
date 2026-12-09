@@ -1,0 +1,2 @@
+# Secret VAPID keys: never commit
+webpush/vapid_keys.php
